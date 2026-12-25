@@ -5,142 +5,136 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Digital-Werkstatt</title>
   <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #2b4c7e;
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: sans-serif;
-      max-width: 780px;
-      margin: 32px auto;
-      padding: 0 18px;
-      line-height: 1.5;
-      color: #222;
-      background-color: #fafafa;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+      line-height: 1.55;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
     }
     h1 {
-      color: #1a56db;
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .untertitel {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .raster {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .kachel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .kachel h2 {
+      margin: 0 0 6px;
+      font-size: 1.1rem;
+    }
+    .kachel p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .link-btn {
+      align-self: flex-start;
+      text-decoration: none;
+      font-size: 0.85rem;
+      color: var(--accent);
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      padding: 6px 12px;
+      border-radius: 7px;
+    }
+    .link-btn:hover {
+      background: #eef2f7;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--muted);
       margin-bottom: 6px;
     }
-    .reihe {
-      background: #ffffff;
-      border: 1px solid #e5e7eb;
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 12px 0;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .meta {
-      min-width: 240px;
-      flex: 1 1 320px;
-    }
-    .titel-zeile {
-      font-weight: 600;
-      font-size: 1rem;
-      color: #111827;
-    }
-    .jahr-preis {
-      font-size: 0.85rem;
-      color: #6b7280;
-      margin-top: 2px;
-    }
-    .preis-klein {
-      color: #4b5563;
-      font-weight: 500;
-    }
-    .auswahl {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .knopf {
-      display: inline-block;
-      background: #1a56db;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 7px 12px;
-      border-radius: 7px;
-      font-size: 0.88rem;
-    }
-    .knopf:hover {
-      background: #1e40af;
+    footer {
+      margin-top: 36px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
     }
   </style>
 </head>
 <body>
-  <h1>Digital-Werkstatt</h1>
-  <p>Geschichten zum Lesen, Hören oder als PDF-Download – einzeln wählbar.</p>
+  <header>
+    <h1>Digital-Werkstatt</h1>
+    <p class="untertitel">Dein persönlicher Raum für Buch, Web-Apps und Notizen – kostenlos aufgebaut.</p>
+  </header>
 
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">1. Eine Reise durch Zeit, Erinnerungen und…</div>
-      <div class="jahr-preis">Jahr: offen · <span class="preis-klein">0,79 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
+  <main class="raster">
+    <section class="kachel">
+      <div>
+        <span class="badge">Bereich 1</span>
+        <h2>Buch &amp; Geschichten</h2>
+        <p>Einzelne Geschichten zum Lesen, Hören oder als PDF-Download (6 fertig, weitere in Arbeit).</p>
+      </div>
+      <a class="link-btn" href="buch.html">Zu den Geschichten →</a>
+    </section>
 
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">2. 2026 – Fotos, Erinnerungen und die zweite…</div>
-      <div class="jahr-preis">Jahr: 2026 · <span class="preis-klein">0,98 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
+    <section class="kachel">
+      <div>
+        <span class="badge">Bereich 2</span>
+        <h2>Apps &amp; Themen-Seiten</h2>
+        <p>Eigene Werkzeuge wie Mein-Depot-App und künftige kleine Web-Anwendungen.</p>
+      </div>
+      <a class="link-btn" href="https://igorharryschaaf-rgb.github.io/mein-depot-App/">Mein-Depot-App öffnen</a>
+    </section>
 
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">3. Das Wundergewehr</div>
-      <div class="jahr-preis">Jahr: 1975 · <span class="preis-klein">0,79 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
+    <section class="kachel">
+      <div>
+        <span class="badge">Bereich 3</span>
+        <h2>Zugriff &amp; Link-Freigabe</h2>
+        <p>Gezieltes Teilen einzelner Links mit Testlesern – später erweiterbar.</p>
+      </div>
+      <a class="link-btn" href="#hinweise">Hinweise</a>
+    </section>
 
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">4. Ein Jahr, das ich damals nicht verstand</div>
-      <div class="jahr-preis">Jahr: offen · <span class="preis-klein">0,98 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
+    <section class="kachel">
+      <div>
+        <span class="badge">Bereich 4</span>
+        <h2>Werkstatt-Notizen</h2>
+        <p>Ideen, Jahreszahlen und nächste Schritte für deine Sammlung.</p>
+      </div>
+      <a class="link-btn" href="buch.html">Übersicht prüfen</a>
+    </section>
+  </main>
 
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">5. Das Messer meines Vaters</div>
-      <div class="jahr-preis">Jahr: 1983 · <span class="preis-klein">0,79 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
-
-  <div class="reihe">
-    <div class="meta">
-      <div class="titel-zeile">6. 62-Ist das Leben schon vorbei</div>
-      <div class="jahr-preis">Jahr: offen · <span class="preis-klein">0,98 €</span></div>
-    </div>
-    <div class="auswahl">
-      <a class="knopf" href="#">Lesen</a>
-      <a class="knopf" href="#">Hören</a>
-      <a class="knopf" href="#">PDF Download</a>
-    </div>
-  </div>
+  <footer id="hinweise">
+    Digital-Werkstatt · GitHub Pages
+  </footer>
 </body>
 </html>

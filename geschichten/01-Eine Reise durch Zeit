@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nut Splinters – Eine Reise durch Zeit – Digital-Werkstatt</title>
+  <style>
+    body { margin: 0; padding: 28px 16px; background: #fbf8f1; color: #2b2620; font-family: Georgia, serif; }
+    main { max-width: 72ch; margin: 0 auto; font-size: 19px; line-height: 1.72; }
+    .meta { font-family: system-ui, sans-serif; font-size: 13px; color: #6e655b; margin-bottom: 6px; }
+    h1 { margin: 0 0 24px; font-size: 32px; line-height: 1.2; }
+    hr { border: 0; border-top: 1px solid #d8d0c3; margin: 28px 0; }
+    .leiste { position: sticky; top: 8px; display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; font-family: system-ui, sans-serif; }
+    .leiste button, .leiste a { font-size: 13px; padding: 6px 10px; border-radius: 6px; border: 1px solid #c9c0b1; background: #fff; color: #2b2620; text-decoration: none; cursor: pointer; }
+    body.papier { background: #ffffff; color: #1a1a1a; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="leiste">
+      <a href="../buch.html">Buch</a>
+      <button type="button" id="btnMinus">A-</button>
+      <button type="button" id="btnPlus">A+</button>
+      <button type="button" id="btnModus">Papier</button>
+    </div>
+    <div class="meta">Geschichte 01 · 1963</div>
+    <h1>Nut Splinters – Eine Reise durch Zeit</h1>
+    <article>
+    <p>Nummer: 01 | Titel: Nut Splinters – Eine Reise durch Zeit | Jahr: 1963<br>Nut Splinters – Eine Reise durch Zeit, (1963–heute)<br>Manchmal muss ein Mensch weit reisen, um zu verstehen, wo seine Wurzeln liegen. Und manchmal muss er alt werden, um zu erkennen, wie unglaublich weit die Welt gekommen ist.<br>Erste Hälfte – Als die Welt noch größer war als unsere Möglichkeiten<br>1963 – Ein Kind wird in eine andere Welt geboren<br>Im Jahr 1963 wurde ich in Kasachstan geboren. Kasachstan war damals eine Sowjetrepublik, ein Teil der gewaltigen Sowjetunion. Eine Weltmacht, deren Grenzen sich über einen riesigen Teil der Erde erstreckten und deren politischer Einfluss bis weit über Europa hinausreichte.<br>Meine Eltern konnten damals nicht ahnen, dass ihr Sohn eines Tages in einem anderen Land leben, mehrere Sprachen und Kulturen kennenlernen und auf eine Welt zurückblicken würde, die sich innerhalb eines einzigen Menschenlebens beinahe vollständig verändert hatte.<br>Wenn ich heute an meine Geburt denke, muss ich ein wenig schmunzeln. Ich kam in eine Welt ohne Internet, ohne Smartphone und ohne künstliche Intelligenz. Niemand konnte damals ahnen, dass eines Tages ein Mensch mit einer Maschine sprechen würde, die ihm Geschichten schreibt, Fragen beantwortet und sogar dabei hilft, sein eigenes Leben aufzuschreiben.<br>Vielleicht hätte mein Vater gefragt:<br>„Was soll das denn für eine Maschine sein?“<br>Und ich hätte ihm geantwortet:<br>„Vater, sie kann schreiben, ohne eine Schule besucht zu haben.“<br>„Dann“, hätte er vermutlich gesagt, „muss ich erst einmal sehen, ob sie auch etwas Vernünftiges schreibt!“<br>Damit hätte er durchaus recht gehabt.<br>Damals war die Welt langsamer. Nachrichten kamen über Radio und Fernsehen, Wissen stand in Büchern und Zeitungen, und wer etwas erfahren wollte, musste Menschen fragen, nachschlagen oder selbst Erfahrungen sammeln.<br>Ein Brief brauchte Zeit. Ein Telefonat erforderte manchmal Geduld. Ein Foto war etwas Besonderes, denn jeder Film hatte nur eine begrenzte Anzahl von Aufnahmen.<br>Niemand fotografierte damals zwanzigmal denselben Teller Essen, nur um später das schönste Bild für irgendein soziales Netzwerk auszuwählen.<br>Wir lebten einfach.<br>Nicht unbedingt besser, nicht unbedingt schlechter. Aber anders.<br>Die Menschen hatten weniger technische Möglichkeiten. Dafür gab es häufig mehr Gelegenheiten, miteinander zu sprechen, gemeinsam etwas zu unternehmen und einen Abend zu verbringen, ohne dass ständig ein Gerät Aufmerksamkeit verlangte.<br>Natürlich war auch diese Welt nicht friedlich und sorgenfrei. Es gab Armut, Ungerechtigkeit, Krankheiten, Streit und politische Unterdrückung. Doch als Kind nimmt man die Welt zunächst so an, wie sie einem begegnet.<br>Man weiß nicht, dass die eigene Gegenwart eines Tages Geschichte sein wird.<br>Man weiß nur, dass morgen wieder Schule ist.<br>Zwei Supermächte und ein kleiner Junge<br>Meine Kindheit fiel in die Zeit des Kalten Krieges. Die Welt war in zwei große politische Lager geteilt. Auf der einen Seite standen die Vereinigten Staaten und ihre Verbündeten, auf der anderen die Sowjetunion und die mit ihr verbundenen Staaten.<br>Beide Seiten wollten stärker sein als die andere. Sie entwickelten Waffen, bauten Raketen, investierten in Wissenschaft und Technik und versuchten, ihren politischen Einfluss auszuweiten.<br>Für die Erwachsenen war das eine ernste Angelegenheit.<br>Für uns Kinder war die Welt zunächst viel kleiner.<br>Sie bestand aus unserer Familie, den Nachbarn, der Schule, den Straßen und den Höfen, auf denen wir spielten. Dort wurden Freundschaften geschlossen, kleine Abenteuer erlebt und manchmal auch handfeste Streitigkeiten ausgetragen.<br>Wir hatten unsere eigenen Machtkämpfe.<br>Wer durfte beim Fußball die Mannschaft wählen? Wer bekam das bessere Fahrrad? Wer konnte schneller laufen? Und wer hatte den Mut, sich gegen einen größeren Jungen zu behaupten?<br>Manchmal waren die Konflikte schnell vergessen. Man stritt sich, schimpfte, versöhnte sich und spielte anschließend wieder gemeinsam.<br>Andere Auseinandersetzungen waren weniger harmlos. Wer schwächer war, musste gelegentlich lernen, sich zu verteidigen. Dabei entdeckte man früh, dass körperliche Stärke nicht alles bedeutete.<br>Es gab Jungen, die besonders laut auftraten, aber schnell verschwanden, wenn es ernst wurde. Und es gab stille Menschen, auf deren Wort man sich verlassen konnte.<br>Vielleicht war das eine meiner ersten Lektionen über Menschen: Man sollte nicht zu schnell urteilen.<br>Während wir uns auf unseren kleinen Schauplätzen behaupteten, kämpften die großen Mächte um die Vorherrschaft auf der Erde – und sogar darüber hinaus.<br>Nicht weit von Kasachstan lag Baikonur, von wo aus die Sowjetunion ihre Raketen und Raumfahrzeuge ins All schickte.<br>Der Weltraum wurde zum Schauplatz eines gewaltigen Wettbewerbs. Wer würde zuerst einen Satelliten ins All bringen? Wer würde den ersten Menschen ins Weltall schicken? Und wer würde schließlich den Mond erreichen?<br>Die Erwachsenen sprachen über Technik, Politik und nationale Überlegenheit.<br>Ein Kind dachte vielleicht nur:<br>Wie sieht die Erde wohl von dort oben aus?</p>
+    <p>1969 – Als die Menschen den Mond betraten<br>Am 20. Juli 1969 geschah etwas, das die Menschheitsgeschichte verändern sollte.<br>Die amerikanischen Astronauten Neil Armstrong und Buzz Aldrin landeten mit der Mondfähre auf dem Mond. Armstrong betrat als erster Mensch die Mondoberfläche.<br>Ich war sechs Jahre alt.<br>Heute kann ich mir vorstellen, wie außergewöhnlich dieses Ereignis für die Menschen jener Zeit gewesen sein muss. Millionen verfolgten die Übertragung im Fernsehen oder hörten die Nachrichten im Radio.<br>Ein Mensch hatte tatsächlich die Erde verlassen und einen anderen Himmelskörper betreten.<br>Was früher nur in Geschichten, Romanen und wissenschaftlichen Überlegungen existiert hatte, war Wirklichkeit geworden.<br>Der Mond war nicht mehr nur eine helle Scheibe am Nachthimmel.<br>Er war ein Ort, auf dem Menschen gegangen waren.<br>Vielleicht hätte ich damals gern einen Astronauten gefragt:<br>„Ist es dort oben wirklich so still?“<br>Und vielleicht hätte er geantwortet:<br>„Ja, Junge. Aber wenn du wieder auf die Erde schaust, merkst du erst, wie schön unser Zuhause ist.“<br>Damals konnte ich nicht wissen, dass ich selbst eines Tages eine andere Art von Reise antreten würde.<br>Ich würde nicht ins Weltall fliegen. Aber ich würde meine vertraute Heimat verlassen, eine neue Sprache lernen und in einer anderen Gesellschaft ein neues Leben beginnen.<br>Später sollte ich erkennen, dass es viele Arten gibt, Grenzen zu überschreiten.<br>Manche Grenzen liegen zwischen Ländern. Andere zwischen Sprachen und Kulturen. Und wieder andere befinden sich im eigenen Kopf.<br>Die Schule des Lebens<br>In den 1970er-Jahren ging ich zur Schule.<br>Der Unterricht war geprägt von festen Regeln, Disziplin und klaren Erwartungen. Wir lernten lesen, schreiben und rechnen. Wir beschäftigten uns mit Mathematik, Naturwissenschaften, Geschichte und den Vorstellungen des politischen Systems, in dem wir lebten.<br>Nicht jede Unterrichtsstunde blieb mir für mein späteres Leben in Erinnerung.<br>Manche Formeln verschwanden irgendwann aus meinem Gedächtnis. Andere Kenntnisse wurden mit den Jahren wichtiger, als ich damals hätte vermuten können.<br>Doch die eigentliche Schule des Lebens fand nicht immer im Klassenzimmer statt.<br>Sie begann häufig auf der Straße.<br>Dort gab es keine Noten und keine Zeugnisse. Niemand verteilte Urkunden für besonders geschicktes Verhalten. Man musste selbst herausfinden, wie man mit anderen Menschen zurechtkam.<br>Ein Streit konnte innerhalb weniger Minuten entstehen.<br>„Warum hast du meinen Ball genommen?“, fragte einer.<br>„Weil du ihn sowieso nicht richtig schießen kannst“, antwortete der andere.<br>„Das werden wir ja sehen!“<br>Und schon war aus einer gewöhnlichen Unterhaltung ein kleiner Wettkampf geworden.<br>Manchmal schlichteten andere Kinder den Streit. Manchmal feuerten sie die Beteiligten an. Und manchmal musste man selbst entscheiden, ob es sinnvoll war, weiterzumachen oder lieber nachzugeben.<br>Mit der Zeit lernte man, dass Nachgeben nicht immer Schwäche bedeutet.<br>Eine Entschuldigung konnte schwieriger sein als eine Auseinandersetzung. Eine ausgestreckte Hand verlangte manchmal mehr Mut als eine geballte Faust.<br>Ich möchte meine Kindheit nicht romantisieren. Nicht jede Härte war eine wertvolle Lebenserfahrung. Manche Situationen waren einfach ungerecht oder unangenehm.<br>Aber ich erinnere mich auch an die schönen Seiten.<br>An das Spielen bis zum Abend, an Fahrräder, an spontane Unternehmungen und an die Fantasie, mit der wir aus einem gewöhnlichen Hof eine ganze Abenteuerwelt machten.<br>Wir brauchten keinen Bildschirm, um uns zu beschäftigen.<br>Ein Stück Holz konnte ein Schwert sein. Ein Fahrrad wurde zum Rennwagen. Und eine freie Fläche verwandelte sich in ein Fußballstadion, in dem wir selbstverständlich alle Weltmeister werden wollten.<br>Wenn ich heute darüber nachdenke, muss ich lachen.<br>Damals hatten wir vielleicht keine digitalen Spiele, aber wir hatten etwas, das kein Computer automatisch liefern kann: unsere eigene Fantasie.<br>Erwachsenwerden in einer unruhigen Welt<br>In den 1980er-Jahren wurde aus dem Jungen allmählich ein erwachsener Mann.<br>Das Leben bekam eine andere Bedeutung. Es ging nicht mehr nur um persönliche Wünsche und Unternehmungen. Es ging um Verantwortung, Familie, Arbeit und Zukunft.<br>Man musste Entscheidungen treffen, deren Folgen nicht nur einen selbst betrafen.<br>Während ich mein eigenes Leben aufbaute, veränderte sich die politische Welt.<br>Die Sowjetunion erschien nach außen weiterhin als gewaltige und stabile Macht. Doch unter der Oberfläche nahmen wirtschaftliche Schwierigkeiten und gesellschaftliche Spannungen zu.<br>Ein besonders schwerer Konflikt war der sowjetisch-afghanische Krieg, der Ende 1979 begann.<br>Junge Männer wurden zum Militärdienst eingezogen und nach Afghanistan geschickt. Für ihre Familien begann häufig eine Zeit der Angst und Ungewissheit.<br>Ich stelle mir eine Mutter vor, die ihrem Sohn beim Packen zusieht.<br>„Wann kommst du zurück?“, fragt sie.<br>Der junge Mann versucht zu lächeln.<br>„Bald, Mama. Mach dir keine Sorgen.“<br>Doch beide wissen, dass er keine verlässliche Antwort geben kann.<br>Sein Vater steht daneben und sagt vielleicht nur:<br>„Pass auf dich auf. Und vergiss nicht, dass wir auf dich warten.“<br>Solche Worte sind kurz. Aber manchmal tragen sie mehr Gewicht als lange Reden.<br>Der Krieg war weit entfernt und dennoch Teil des Alltags vieler Familien. Briefe und Nachrichten wurden zu wichtigen Verbindungen zwischen Menschen, die nicht wussten, wann sie sich wiedersehen würden.<br>Manche Soldaten kehrten körperlich verwundet zurück. Andere trugen seelische Verletzungen, über die sie kaum sprechen konnten. Manche kamen nicht zurück.<br>Die großen politischen Entscheidungen fanden weit entfernt statt. Ihre Folgen erreichten jedoch die Wohnungen, Familien und Herzen ganz gewöhnlicher Menschen.<br>So lernte man, dass Geschichte nicht nur aus Staatsmännern, Verträgen und militärischen Strategien besteht.<br>Sie besteht vor allem aus Menschen.<br>1986 – Das Jahr der Risse<br>Manche Jahre bleiben in der Erinnerung, weil sie mehrere Ereignisse miteinander verbinden, die das eigene Weltbild verändern.<br>1986 war ein solches Jahr.<br>In Alma-Ata, dem heutigen Almaty, kam es im Dezember zu Protesten. Die sowjetische Führung hatte den langjährigen kasachischen Parteichef Dinmuchamed Kunajew abgesetzt und durch Gennadi Kolbin ersetzt, der zuvor nicht in Kasachstan gearbeitet hatte.<br>Viele Menschen empfanden diese Entscheidung als Missachtung der Bevölkerung.<br>Vor allem junge Kasachen gingen auf die Straße. Sie wollten nicht einfach hinnehmen, dass über die Führung ihrer Republik entschieden wurde, ohne ihre Interessen zu berücksichtigen.<br>Die Proteste wurden gewaltsam aufgelöst. Es kam zu Festnahmen und Repressionen.<br>Für die politische Führung war es eine Frage der Kontrolle.<br>Für viele Demonstranten ging es um Würde, Mitbestimmung und die eigene Identität.<br>1m 19s nachgedacht<br>Nut Splinters – Eine Reise durch Zeit, Erinnerungen und den Wandel der Welt (1963–heute)<br>Manchmal muss ein Mensch weit reisen, um zu verstehen, wo seine Wurzeln liegen. Und manchmal muss er alt werden, um zu erkennen, wie unglaublich weit die Welt gekommen ist.<br>Erste Hälfte – Als die Welt noch größer war als unsere Möglichkeiten<br>1963 – Ein Kind wird in eine andere Welt geboren<br>Im Jahr 1963 wurde ich in Kasachstan geboren. Kasachstan war damals eine Sowjetrepublik, ein Teil der gewaltigen Sowjetunion. Eine Weltmacht, deren Grenzen sich über einen riesigen Teil der Erde erstreckten und deren politischer Einfluss bis weit über Europa hinausreichte.<br>Meine Eltern konnten damals nicht ahnen, dass ihr Sohn eines Tages in einem anderen Land leben, mehrere Sprachen und Kulturen kennenlernen und auf eine Welt zurückblicken würde, die sich innerhalb eines einzigen Menschenlebens beinahe vollständig verändert hatte.<br>Wenn ich heute an meine Geburt denke, muss ich ein wenig schmunzeln. Ich kam in eine Welt ohne Internet, ohne Smartphone und ohne künstliche Intelligenz. Niemand konnte damals ahnen, dass eines Tages ein Mensch mit einer Maschine sprechen würde, die ihm Geschichten schreibt, Fragen beantwortet und sogar dabei hilft, sein eigenes Leben aufzuschreiben.<br>Vielleicht hätte mein Vater gefragt:<br>„Was soll das denn für eine Maschine sein?“<br>Und ich hätte ihm geantwortet:<br>„Vater, sie kann schreiben, ohne eine Schule besucht zu haben.“<br>„Dann“, hätte er vermutlich gesagt, „muss ich erst einmal sehen, ob sie auch etwas Vernünftiges schreibt!“<br>Damit hätte er durchaus recht gehabt.<br>Damals war die Welt langsamer. Nachrichten kamen über Radio und Fernsehen, Wissen stand in Büchern und Zeitungen, und wer etwas erfahren wollte, musste Menschen fragen, nachschlagen oder selbst Erfahrungen sammeln.<br>Ein Brief brauchte Zeit. Ein Telefonat erforderte manchmal Geduld. Ein Foto war etwas Besonderes, denn jeder Film hatte nur eine begrenzte Anzahl von Aufnahmen.<br>Niemand fotografierte damals zwanzigmal denselben Teller Essen, nur um später das schönste Bild für irgendein soziales Netzwerk auszuwählen.<br>Wir lebten einfach.<br>Nicht unbedingt besser, nicht unbedingt schlechter. Aber anders.<br>Die Menschen hatten weniger technische Möglichkeiten. Dafür gab es häufig mehr Gelegenheiten, miteinander zu sprechen, gemeinsam etwas zu unternehmen und einen Abend zu verbringen, ohne dass ständig ein Gerät Aufmerksamkeit verlangte.<br>Natürlich war auch diese Welt nicht friedlich und sorgenfrei. Es gab Armut, Ungerechtigkeit, Krankheiten, Streit und politische Unterdrückung. Doch als Kind nimmt man die Welt zunächst so an, wie sie einem begegnet.<br>Man weiß nicht, dass die eigene Gegenwart eines Tages Geschichte sein wird.<br>Man weiß nur, dass morgen wieder Schule ist.<br>Zwei Supermächte und ein kleiner Junge<br>Meine Kindheit fiel in die Zeit des Kalten Krieges. Die Welt war in zwei große politische Lager geteilt. Auf der einen Seite standen die Vereinigten Staaten und ihre Verbündeten, auf der anderen die Sowjetunion und die mit ihr verbundenen Staaten.<br>Beide Seiten wollten stärker sein als die andere. Sie entwickelten Waffen, bauten Raketen, investierten in Wissenschaft und Technik und versuchten, ihren politischen Einfluss auszuweiten.<br>Für die Erwachsenen war das eine ernste Angelegenheit.<br>Für uns Kinder war die Welt zunächst viel kleiner.<br>Sie bestand aus unserer Familie, den Nachbarn, der Schule, den Straßen und den Höfen, auf denen wir spielten. Dort wurden Freundschaften geschlossen, kleine Abenteuer erlebt und manchmal auch handfeste Streitigkeiten ausgetragen.<br>Wir hatten unsere eigenen Machtkämpfe.<br>Wer durfte beim Fußball die Mannschaft wählen? Wer bekam das bessere Fahrrad? Wer konnte schneller laufen? Und wer hatte den Mut, sich gegen einen größeren Jungen zu behaupten?<br>Manchmal waren die Konflikte schnell vergessen. Man stritt sich, schimpfte, versöhnte sich und spielte anschließend wieder gemeinsam.<br>Andere Auseinandersetzungen waren weniger harmlos. Wer schwächer war, musste gelegentlich lernen, sich zu verteidigen. Dabei entdeckte man früh, dass körperliche Stärke nicht alles bedeutete.<br>Es gab Jungen, die besonders laut auftraten, aber schnell verschwanden, wenn es ernst wurde. Und es gab stille Menschen, auf deren Wort man sich verlassen konnte.<br>Vielleicht war das eine meiner ersten Lektionen über Menschen: Man sollte nicht zu schnell urteilen.<br>Während wir uns auf unseren kleinen Schauplätzen behaupteten, kämpften die großen Mächte um die Vorherrschaft auf der Erde – und sogar darüber hinaus.<br>Nicht weit von Kasachstan lag Baikonur, von wo aus die Sowjetunion ihre Raketen und Raumfahrzeuge ins All schickte.<br>Der Weltraum wurde zum Schauplatz eines gewaltigen Wettbewerbs. Wer würde zuerst einen Satelliten ins All bringen? Wer würde den ersten Menschen ins Weltall schicken? Und wer würde schließlich den Mond erreichen?<br>Die Erwachsenen sprachen über Technik, Politik und nationale Überlegenheit.<br>Ein Kind dachte vielleicht nur:<br>Wie sieht die Erde wohl von dort oben aus?<br>1969 – Als die Menschen den Mond betraten<br>Am 20. Juli 1969 geschah etwas, das die Menschheitsgeschichte verändern sollte.<br>Die amerikanischen Astronauten Neil Armstrong und Buzz Aldrin landeten mit der Mondfähre auf dem Mond. Armstrong betrat als erster Mensch die Mondoberfläche.<br>Ich war sechs Jahre alt.<br>Heute kann ich mir vorstellen, wie außergewöhnlich dieses Ereignis für die Menschen jener Zeit gewesen sein muss. Millionen verfolgten die Übertragung im Fernsehen oder hörten die Nachrichten im Radio.<br>Ein Mensch hatte tatsächlich die Erde verlassen und einen anderen Himmelskörper betreten.<br>Was früher nur in Geschichten, Romanen und wissenschaftlichen Überlegungen existiert hatte, war Wirklichkeit geworden.<br>Der Mond war nicht mehr nur eine helle Scheibe am Nachthimmel.<br>Er war ein Ort, auf dem Menschen gegangen waren.<br>Vielleicht hätte ich damals gern einen Astronauten gefragt:<br>„Ist es dort oben wirklich so still?“<br>Und vielleicht hätte er geantwortet:<br>„Ja, Junge. Aber wenn du wieder auf die Erde schaust, merkst du erst, wie schön unser Zuhause ist.“<br>Damals konnte ich nicht wissen, dass ich selbst eines Tages eine andere Art von Reise antreten würde.<br>Ich würde nicht ins Weltall fliegen. Aber ich würde meine vertraute Heimat verlassen, eine neue Sprache lernen und in einer anderen Gesellschaft ein neues Leben beginnen.<br>Später sollte ich erkennen, dass es viele Arten gibt, Grenzen zu überschreiten.<br>Manche Grenzen liegen zwischen Ländern. Andere zwischen Sprachen und Kulturen. Und wieder andere befinden sich im eigenen Kopf.<br>Die Schule des Lebens<br>In den 1970er-Jahren ging ich zur Schule.<br>Der Unterricht war geprägt von festen Regeln, Disziplin und klaren Erwartungen. Wir lernten lesen, schreiben und rechnen. Wir beschäftigten uns mit Mathematik, Naturwissenschaften, Geschichte und den Vorstellungen des politischen Systems, in dem wir lebten.<br>Nicht jede Unterrichtsstunde blieb mir für mein späteres Leben in Erinnerung.<br>Manche Formeln verschwanden irgendwann aus meinem Gedächtnis. Andere Kenntnisse wurden mit den Jahren wichtiger, als ich damals hätte vermuten können.<br>Doch die eigentliche Schule des Lebens fand nicht immer im Klassenzimmer statt.<br>Sie begann häufig auf der Straße.<br>Dort gab es keine Noten und keine Zeugnisse. Niemand verteilte Urkunden für besonders geschicktes Verhalten. Man musste selbst herausfinden, wie man mit anderen Menschen zurechtkam.<br>Ein Streit konnte innerhalb weniger Minuten entstehen.<br>„Warum hast du meinen Ball genommen?“, fragte einer.<br>„Weil du ihn sowieso nicht richtig schießen kannst“, antwortete der andere.<br>„Das werden wir ja sehen!“<br>Und schon war aus einer gewöhnlichen Unterhaltung ein kleiner Wettkampf geworden.<br>Manchmal schlichteten andere Kinder den Streit. Manchmal feuerten sie die Beteiligten an. Und manchmal musste man selbst entscheiden, ob es sinnvoll war, weiterzumachen oder lieber nachzugeben.<br>Mit der Zeit lernte man, dass Nachgeben nicht immer Schwäche bedeutet.<br>Eine Entschuldigung konnte schwieriger sein als eine Auseinandersetzung. Eine ausgestreckte Hand verlangte manchmal mehr Mut als eine geballte Faust.<br>Ich möchte meine Kindheit nicht romantisieren. Nicht jede Härte war eine wertvolle Lebenserfahrung. Manche Situationen waren einfach ungerecht oder unangenehm.<br>Aber ich erinnere mich auch an die schönen Seiten.<br>An das Spielen bis zum Abend, an Fahrräder, an spontane Unternehmungen und an die Fantasie, mit der wir aus einem gewöhnlichen Hof eine ganze Abenteuerwelt machten.</p>
+    <p>Wir brauchten keinen Bildschirm, um uns zu beschäftigen.<br>Ein Stück Holz konnte ein Schwert sein. Ein Fahrrad wurde zum Rennwagen. Und eine freie Fläche verwandelte sich in ein Fußballstadion, in dem wir selbstverständlich alle Weltmeister werden wollten.<br>Wenn ich heute darüber nachdenke, muss ich lachen.<br>Damals hatten wir vielleicht keine digitalen Spiele, aber wir hatten etwas, das kein Computer automatisch liefern kann: unsere eigene Fantasie.<br>Erwachsenwerden in einer unruhigen Welt<br>In den 1980er-Jahren wurde aus dem Jungen allmählich ein erwachsener Mann.<br>Das Leben bekam eine andere Bedeutung. Es ging nicht mehr nur um persönliche Wünsche und Unternehmungen. Es ging um Verantwortung, Familie, Arbeit und Zukunft.<br>Man musste Entscheidungen treffen, deren Folgen nicht nur einen selbst betrafen.<br>Während ich mein eigenes Leben aufbaute, veränderte sich die politische Welt.<br>Die Sowjetunion erschien nach außen weiterhin als gewaltige und stabile Macht. Doch unter der Oberfläche nahmen wirtschaftliche Schwierigkeiten und gesellschaftliche Spannungen zu.<br>Ein besonders schwerer Konflikt war der sowjetisch-afghanische Krieg, der Ende 1979 begann.<br>Junge Männer wurden zum Militärdienst eingezogen und nach Afghanistan geschickt. Für ihre Familien begann häufig eine Zeit der Angst und Ungewissheit.<br>Ich stelle mir eine Mutter vor, die ihrem Sohn beim Packen zusieht.<br>„Wann kommst du zurück?“, fragt sie.<br>Der junge Mann versucht zu lächeln.<br>„Bald, Mama. Mach dir keine Sorgen.“<br>Doch beide wissen, dass er keine verlässliche Antwort geben kann.<br>Sein Vater steht daneben und sagt vielleicht nur:<br>„Pass auf dich auf und vergiss nicht, dass wir auf dich warten.“<br>Solche Worte sind kurz. Aber manchmal tragen sie mehr Gewicht als lange Reden.<br>Der Krieg war weit entfernt und dennoch Teil des Alltags vieler Familien. Briefe und Nachrichten wurden zu wichtigen Verbindungen zwischen Menschen, die nicht wussten, wann sie sich wiedersehen würden.<br>Manche Soldaten kehrten körperlich verwundet zurück. Andere trugen seelische Verletzungen, über die sie kaum sprechen konnten. Manche kamen nicht zurück.<br>Die großen politischen Entscheidungen fanden weit entfernt statt. Ihre Folgen erreichten jedoch die Wohnungen, Familien und Herzen ganz gewöhnlicher Menschen.<br>So lernte man, dass Geschichte nicht nur aus Staatsmännern, Verträgen und militärischen Strategien besteht.<br>Sie besteht vor allem aus Menschen.<br>1986 – Das Jahr der Risse<br>Manche Jahre bleiben in der Erinnerung, weil sie mehrere Ereignisse miteinander verbinden, die das eigene Weltbild verändern.<br>1986 war ein solches Jahr.<br>In Alma-Ata, dem heutigen Almaty, kam es im Dezember zu Protesten. Die sowjetische Führung hatte den langjährigen kasachischen Parteichef Dinmuchamed Kunajew abgesetzt und durch Gennadi Kolbin ersetzt, der zuvor nicht in Kasachstan gearbeitet hatte.<br>Viele Menschen empfanden diese Entscheidung als Missachtung der Bevölkerung.<br>Vor allem junge Kasachen gingen auf die Straße. Sie wollten nicht einfach hinnehmen, dass über die Führung ihrer Republik entschieden wurde, ohne ihre Interessen zu berücksichtigen.<br>Die Proteste wurden gewaltsam aufgelöst. Es kam zu Festnahmen und Repressionen.<br>Für die politische Führung war es eine Frage der Kontrolle.<br>Für viele Demonstranten ging es um Würde, Mitbestimmung und die eigene Identität.<br>Nicht jeder verstand die Ereignisse auf dieselbe Weise. Doch die Proteste machten deutlich, dass die sowjetische Ordnung nicht so unerschütterlich war, wie sie nach außen erscheinen wollte.<br>Im selben Jahr erschütterte eine andere Katastrophe die Welt.<br>Am 26. April 1986 ereignete sich im Kernkraftwerk Tschernobyl in der Ukraine ein schwerer Reaktorunfall.<br>Ein technischer Versuch endete in einer Katastrophe. Der Reaktorblock 4 wurde zerstört, radioaktive Stoffe gelangten in die Umwelt.<br>Die Gefahr war besonders beunruhigend, weil man sie nicht sehen, riechen oder schmecken konnte.<br>Ein Mensch konnte draußen spazieren gehen und nicht erkennen, ob die Umgebung gefährlich war.<br>Gerade deshalb waren verlässliche Informationen und rechtzeitige Warnungen so wichtig.<br>Tschernobyl zeigte, wie gefährlich es ist, wenn technische Risiken unterschätzt, Sicherheitsregeln vernachlässigt und Informationen zurückgehalten werden.<br>Als Ingenieur habe ich später immer wieder erlebt, welche Verantwortung mit technischer Entwicklung verbunden ist.<br>Eine Maschine kann beeindruckende Leistungen erbringen. Eine Anlage kann kompliziert und hochmodern sein. Doch wenn Sicherheit, Kontrolle und menschliche Verantwortung vernachlässigt werden, kann Technik zur Gefahr werden.<br>Vielleicht war Tschernobyl deshalb auch eine Lektion, die weit über die Kerntechnik hinausging.<br>Fortschritt braucht Verantwortung.<br>Die Ereignisse von Alma-Ata und Tschernobyl waren unterschiedlich. Doch beide zeigten, dass die scheinbare Stabilität eines Systems Risse bekommen hatte.<br>Damals konnte niemand genau wissen, welche Veränderungen noch folgen würden.<br>Die Geschichte war bereits unterwegs.<br>Und ich ahnte nicht, dass ich selbst schon bald eine Entscheidung treffen würde, die mein Leben ebenso grundlegend verändern sollte.<br>1988 – Der Abschied von meiner Heimat<br>1988 traf ich eine Entscheidung, die mein Leben in zwei große Abschnitte teilen sollte.<br>Gemeinsam mit meinem Vater, meiner Mutter, meinem Bruder Dimitrie und meiner Oma verließ ich Kasachstan und ging nach Deutschland.<br>Ein einziger Satz. Doch dahinter verbarg sich eine ganze Welt.<br>Eine Heimat zu verlassen bedeutet nicht nur, einen Wohnort aufzugeben. Man verlässt Straßen, deren Verlauf man kennt, vertraute Gesichter, Stimmen, Gerüche und Gewohnheiten. Man lässt Orte zurück, an denen man gelacht, gestritten, gearbeitet und wichtige Entscheidungen getroffen hat.<br>Man nimmt zwar seine Erinnerungen mit, aber nicht die Möglichkeit, jederzeit in die vertraute Umgebung zurückzukehren.<br>Ich erinnere mich an den Gedanken, dass vor uns etwas Neues lag. Wir wussten nicht genau, was uns erwartete. Wir hatten Hoffnungen, aber auch Unsicherheiten.<br>Deutschland war für uns nicht einfach ein anderes Land. Es war eine neue Wirklichkeit.<br>Eine andere Sprache. Andere gesellschaftliche Regeln. Andere Gewohnheiten. Andere Vorstellungen davon, wie man arbeitet, lebt und miteinander umgeht.<br>Man konnte einen Gedanken haben, aber nicht immer die richtigen Worte finden.<br>Man konnte eine Frage stellen wollen, aber musste zunächst überlegen, wie man sie formuliert.<br>Und manchmal verstand man zwar jedes einzelne Wort, aber nicht, was der Gesprächspartner eigentlich meinte.<br>Ich stelle mir eine unserer ersten Begegnungen mit der deutschen Bürokratie vor.<br>„Sie benötigen dieses Formular“, erklärte ein freundlicher Beamter.<br>„Welches Formular?“, fragte ich.<br>„Das Formular, das Sie dafür benötigen.“<br>Ich hätte am liebsten zurückgefragt:<br>„Wenn ich schon wüsste, welches Formular ich benötige, warum sollte ich dann zu Ihnen kommen?“<br>Aber man lernt schnell, dass Humor in einem fremden Land besonders nützlich sein kann. Er öffnet Türen, die mit Sprachkenntnissen allein manchmal verschlossen bleiben.<br>Ein Neuanfang verlangt Geduld. Man muss akzeptieren, dass man nicht alles sofort versteht. Selbstständigkeit bedeutet plötzlich, wieder Fragen stellen zu müssen.<br>Das ist nicht immer angenehm. Aber es ist auch eine Chance.<br>Denn wer bereit ist, etwas Neues zu lernen, bleibt beweglich.<br>Wir gingen diesen Weg als Familie. Jeder musste sich auf seine Weise anpassen. Jeder brachte seine eigenen Erinnerungen und Erwartungen mit.<br>Damals wusste ich nicht, wie viel Kraft mir die Erfahrungen aus meiner bisherigen Lebenszeit später geben würden.<br>Heute sehe ich 1988 als eine der wichtigsten Grenzen meines Lebens.<br>Auf der einen Seite lag meine Kindheit und Jugend in Kasachstan. Auf der anderen begann mein Leben in Deutschland.<br>Doch ich hatte meine Vergangenheit nicht an der Grenze zurückgelassen.<br>Sie kam mit mir.<br>1989 und 1991 – Wenn die Welt ihre Gestalt verändert<br>Kaum hatte ich in Deutschland begonnen, mich in der neuen Umgebung zurechtzufinden, veränderte sich Europa auf dramatische Weise.<br>Am 9. November 1989 fiel die Berliner Mauer.<br>Jahrzehntelang hatte sie Berlin und symbolisch ganz Europa geteilt. Familien waren voneinander getrennt worden. Menschen konnten nicht frei entscheiden, wohin sie reisen oder wo sie leben wollten.<br>Dann geschah etwas, das viele zuvor kaum für möglich gehalten hatten.<br>Die Grenzen öffneten sich. Menschen gingen auf die andere Seite. Fremde umarmten sich, Familien fanden wieder zusammen, und Bilder von feiernden Menschen auf der Berliner Mauer gingen um die Welt.<br>Ich betrachtete diese Ereignisse mit einer besonderen Aufmerksamkeit.<br>Ich selbst war gerade aus einem politischen System in ein anderes Land gekommen. Und nun erlebte ich, wie sich die politische Ordnung Europas grundlegend veränderte.<br>Am 3. Oktober 1990 wurde Deutschland wiedervereinigt.<br>Doch die Veränderungen gingen weiter.<br>Am 26. Dezember 1991 wurde die Auflösung der Sowjetunion formal abgeschlossen. Die ehemalige Supermacht existierte nicht mehr. Die Sowjetrepubliken wurden unabhängige Staaten.<br>Auch Kasachstan hatte am 16. Dezember 1991 seine Unabhängigkeit erklärt.<br>Es ist ein eigenartiges Gefühl, wenn ein Land, das einen großen Teil der eigenen Lebensgeschichte geprägt hat, plötzlich zu einem Staat gehört, den es in dieser Form vorher nicht gab.<br>Die Landschaft blieb dieselbe. Die Städte verschwanden nicht. Die Menschen gingen weiterhin zur Arbeit, trafen sich mit Freunden und kümmerten sich um ihre Familien.<br>Aber die politische Wirklichkeit hatte sich verändert.<br>Ich stellte mir vor, wie ein älterer Mann in Kasachstan morgens seine Zeitung las und zu seiner Frau sagte:<br>„Weißt du eigentlich, dass wir jetzt in einem unabhängigen Staat leben?“<br>Sie hätte vielleicht geantwortet:<br>„Das weiß ich. Aber kannst du mir sagen, ob dadurch unser Brot billiger wird?“<br>Manchmal sind die Fragen des Alltags unmittelbarer als die großen historischen Ereignisse.<br>Und doch waren diese Ereignisse gewaltig.<br>Die Sowjetunion, in der ich geboren worden war, existierte nicht mehr. Kasachstan war ein unabhängiger Staat geworden. Deutschland, in dem ich ein neues Leben aufbaute, war wiedervereinigt.<br>Meine persönliche Geschichte und die Weltgeschichte hatten sich auf ungewöhnliche Weise miteinander verbunden.<br>Ich hatte mein altes Land verlassen, während sich seine politische Zukunft neugestaltete.<br>Deutschland wurde zu dem Ort, an dem ich meine Zukunft aufbaute. Kasachstan blieb der Ort meiner Herkunft.<br>Beides gehörte nun zu mir.<br>Die 1990er-Jahre – Ein neues Leben beginnt<br>Ein neues Leben beginnt nicht an einem einzigen Tag.<br>Es entsteht Schritt für Schritt.<br>Man lernt die Sprache, findet Arbeit, knüpft Kontakte und entwickelt allmählich ein Gefühl dafür, wie die neue Gesellschaft funktioniert.<br>Manche Dinge versteht man sofort. Andere erst nach Jahren.<br>Es gibt freundliche Menschen, die einem helfen. Es gibt Missverständnisse, die einen zum Nachdenken bringen. Und es gibt Situationen, in denen man sich fragt, warum etwas so kompliziert sein muss.<br>Doch irgendwann merkt man, dass man nicht mehr bei jeder Kleinigkeit überlegen muss.<br>Man kennt die Wege. Man versteht die Abläufe. Man weiß, wen man fragen kann.<br>Aus einer fremden Umgebung wird eine vertraute Lebenswelt.<br>Dabei entdeckt man etwas Wichtiges: Menschen sind sich oft ähnlicher, als ihre unterschiedlichen Lebensweisen vermuten lassen.<br>Sie möchten ihre Familien schützen, ihren Kindern eine gute Zukunft ermöglichen, eine sinnvolle Arbeit finden und ein Leben führen, in dem sie sich sicher fühlen.<br>Die Sprachen sind verschieden. Die Essgewohnheiten vielleicht auch. Aber die Wünsche nach Glück, Gesundheit und Anerkennung sind überall verständlich.<br>Ich musste nicht aufhören, Kasache zu sein, um in Deutschland anzukommen.<br>Und ich musste meine Vergangenheit nicht verleugnen, um eine Zukunft aufzubauen.<br>Im Laufe der Jahre entstand eine Verbindung zwischen zwei Welten.<br>Eine Welt hatte mir meine Wurzeln gegeben. Die andere eröffnete mir neue Möglichkeiten.<br>Vom Wählscheibentelefon zum Smartphone</p>
+    <p>Wenn ich heute mein Smartphone in die Hand nehme, muss ich manchmal über die Entwicklung der letzten Jahrzehnte staunen.</p>
+    <p>Ich kenne noch das Telefon mit Wählscheibe.</p>
+    <p>Wer jemanden anrufen wollte, nahm den Hörer ab und wählte die Telefonnummer Ziffer für Ziffer. Wenn die Leitung besetzt war, musste man warten. Wenn niemand abnahm, versuchte man es später erneut.</p>
+    <p>Es gab keine Kontaktliste, keine Videotelefonie und keine Möglichkeit, einfach ein Foto zu verschicken.</p>
+    <p>Manchmal war schon das Telefonieren selbst ein kleines Abenteuer.</p>
+    <p>Heute reicht ein Fingertipp.</p>
+    <p>Ich kann mit Menschen sprechen, die Tausende Kilometer entfernt leben. Ich sehe ihr Gesicht, höre ihre Stimme und kann ihnen innerhalb weniger Sekunden Bilder oder Dokumente schicken.</p>
+    <p>Ein Smartphone ist inzwischen Telefon, Fotoapparat, Kalender, Navigationsgerät, Musikspieler, Zeitung, Bibliothek und vieles mehr.</p>
+    <p>Früher hätte man für diese Funktionen eine ganze Sammlung unterschiedlicher Geräte benötigt.</p>
+    <p>Aber ich frage mich manchmal, ob wir durch diese ständige Erreichbarkeit wirklich näher zusammengekommen sind.</p>
+    <p>Wir können jederzeit Nachrichten verschicken. Trotzdem fehlt manchmal die Zeit für ein richtiges Gespräch.</p>
+    <p>Ein kurzer Anruf mit den Worten „Wie geht es dir?“ ist nicht automatisch ein Zeichen dafür, dass man sich wirklich für die Antwort interessiert.</p>
+    <p>Die Technik kann eine Verbindung herstellen.</p>
+    <p>Was wir daraus machen, bleibt unsere Aufgabe.</p>
+    <p>### Von Diafilmen und Fotoalben zu Tausenden digitalen Bildern</p>
+    <p>Ich kenne noch Diafilme und Fotoalben.</p>
+    <p>Damals überlegte man genau, wann man auf den Auslöser drückte. Ein Film hatte nur eine begrenzte Anzahl von Aufnahmen. Danach musste er entwickelt werden.</p>
+    <p>Manchmal war die Vorfreude auf die fertigen Bilder größer als das Ergebnis.</p>
+    <p>Auf einem Foto hatte jemand die Augen geschlossen, auf einem anderen war der Kopf abgeschnitten. Und manchmal war ausgerechnet das Bild unscharf, auf das man sich besonders gefreut hatte.</p>
+    <p>Doch es gab auch diese besonderen Aufnahmen, die über Jahrzehnte erhalten blieben.</p>
+    <p>Diaabende waren etwas Besonderes.</p>
+    <p>Man verdunkelte das Zimmer, stellte den Projektor auf und warf die Bilder an die Wand.</p>
+    <p>Plötzlich waren die alten Zeiten wieder da.</p>
+    <p>Ein Familienmitglied erkannte jemanden auf einem Bild.</p>
+    <p>„Schau mal, das ist doch Dimitrie!“</p>
+    <p>„Nein, das ist nicht Dimitrie. Der hatte damals noch viel mehr Haare!“</p>
+    <p>„Na, dann muss es wohl jemand anderes gewesen sein.“</p>
+    <p>Und schon begann eine Diskussion, die manchmal länger dauerte als der eigentliche Diaabend.</p>
+    <p>Heute können wir mit dem Smartphone innerhalb weniger Minuten Hunderte Bilder aufnehmen.</p>
+    <p>Wir fotografieren Reisen, Familienfeiern, Landschaften, unsere Enkel, Haustiere und manchmal sogar unser Mittagessen.</p>
+    <p>Die Speicherkapazität scheint beinahe unbegrenzt.</p>
+    <p>Doch damit entsteht ein neues Problem: Wer soll all diese Bilder später wiederfinden?</p>
+    <p>Man hat Tausende Fotos und sucht ausgerechnet jenes eine, das man gerade zeigen möchte.</p>
+    <p>Die Digitalisierung macht Erinnerungen leichter zugänglich. Sie macht sie aber nicht automatisch unvergänglich.</p>
+    <p>Ein gedrucktes Foto kann Jahrzehnte in einer Schublade liegen. Eine digitale Datei braucht geeignete Speichermedien, Sicherungskopien und gelegentliche Pflege.</p>
+    <p>Vielleicht ist deshalb nicht die Anzahl der Bilder entscheidend.</p>
+    <p>Wichtiger ist, dass wir die Geschichten dahinter bewahren.</p>
+    <p>Ein Foto zeigt einen Augenblick.</p>
+    <p>Eine Erinnerung erzählt, was dieser Augenblick für uns bedeutet hat.</p>
+    <p>### Von Vinylplatten und Kassetten zur Musik überall</p>
+    <p>Auch die Musik hat in meinem Leben eine erstaunliche Reise hinter sich.</p>
+    <p>Ich kenne Vinylplatten, die auf einem Plattenspieler abgespielt wurden.</p>
+    <p>Man nahm die Schallplatte aus der Hülle, legte sie auf den Plattenteller und setzte vorsichtig die Nadel auf.</p>
+    <p>Das war ein kleines Ritual.</p>
+    <p>Später kamen Kassetten hinzu. Man konnte Musik aufnehmen, eigene Zusammenstellungen herstellen und seine Lieblingslieder mitnehmen.</p>
+    <p>Wenn man ein bestimmtes Lied hören wollte, musste man vorspulen oder zurückspulen.</p>
+    <p>Manchmal landete man genau an der richtigen Stelle. Manchmal hörte man erst einmal ein Stück, das man gar nicht gesucht hatte.</p>
+    <p>Heute würde man vermutlich sagen: eine etwas umständliche Suchfunktion.</p>
+    <p>Aber sie funktionierte.</p>
+    <p>Heute ist Musik praktisch überall verfügbar. Ein Smartphone genügt, um Lieder aus aller Welt abzuspielen.</p>
+    <p>Die Auswahl ist riesig.</p>
+    <p>Doch ich glaube, dass sich nicht alles verändert hat.</p>
+    <p>Ein Lied kann uns noch immer an einen Menschen erinnern, an eine Reise, an die Jugend oder an einen besonderen Abend.</p>
+    <p>Manchmal reichen die ersten drei Töne, und plötzlich ist man wieder zwanzig Jahre jünger.</p>
+    <p>Die Technik hat sich verändert.</p>
+    <p>Die Gefühle sind geblieben.</p>
+    <p>### Vom handgeschriebenen Brief zu E-Mail und WhatsApp</p>
+    <p>Ich kenne noch die Zeit der handgeschriebenen Briefe.</p>
+    <p>Man nahm Papier und Stift, überlegte sich seine Worte, schrieb die Adresse auf den Umschlag und brachte den Brief zur Post.</p>
+    <p>Dann begann das Warten.</p>
+    <p>Manchmal dauerte es mehrere Tage, bis die Antwort kam.</p>
+    <p>Und wenn sie endlich im Briefkasten lag, war das ein besonderer Moment.</p>
+    <p>Ein Brief hatte etwas Persönliches. Man erkannte die Handschrift des Absenders, die Art, wie er bestimmte Buchstaben formte, und manchmal sogar seine Stimmung.</p>
+    <p>Heute schreiben wir E-Mails und WhatsApp-Nachrichten.</p>
+    <p>Eine Nachricht erreicht den Empfänger fast augenblicklich.</p>
+    <p>Das ist besonders wertvoll für Familien, die über verschiedene Länder verteilt leben.</p>
+    <p>Doch manchmal vermisse ich die Langsamkeit der alten Kommunikation.</p>
+    <p>Nicht das Warten auf die Post selbst, sondern die Aufmerksamkeit, die mit einem Brief verbunden war.</p>
+    <p>Man setzte sich hin und schrieb bewusst an einen Menschen.</p>
+    <p>Heute kann man in einer Minute zehn Nachrichten verschicken. Aber Geschwindigkeit ist nicht dasselbe wie Nähe.</p>
+    <p>Vielleicht sollten wir deshalb gelegentlich wieder einen Brief schreiben.</p>
+    <p>Nicht, weil die moderne Technik schlecht wäre, sondern weil manche Gedanken mehr Zeit verdienen.</p>
+    <p>### Vom Schwarz-Weiß-Fernsehen zur digitalen Bilderwelt</p>
+    <p>Ich kenne noch das Schwarz-Weiß-Fernsehen.</p>
+    <p>Die Geräte waren groß, die Bildschirme klein und die Programmauswahl begrenzt.</p>
+    <p>Wenn eine interessante Sendung angekündigt war, musste man rechtzeitig einschalten.</p>
+    <p>Es gab keine Möglichkeit, einfach zurückzuspulen oder eine Sendung später anzusehen.</p>
+    <p>Man richtete seinen Tagesablauf manchmal nach dem Fernsehprogramm.</p>
+    <p>Mit dem Farbfernsehen wurde die Welt auf dem Bildschirm lebendiger. Später kamen Videorekorder, Satellitenfernsehen und schließlich digitale Streamingdienste.</p>
+    <p>Heute können wir Filme und Dokumentationen in einer Qualität sehen, die früher kaum vorstellbar gewesen wäre.</p>
+    <p>Doch auch hier gibt es eine neue Herausforderung.</p>
+    <p>Noch nie standen so viele Informationen zur Verfügung. Und noch nie war es so wichtig, zwischen Wahrheit, Meinung und Manipulation zu unterscheiden.</p>
+    <p>Ein überzeugendes Video beweist nicht automatisch, dass eine Geschichte stimmt.</p>
+    <p>Eine gut formulierte Nachricht ist nicht zwangsläufig zuverlässig.</p>
+    <p>Je leistungsfähiger die Technik wird, desto wichtiger wird unser eigenes Urteilsvermögen.</p>
+    <p>Früher mussten wir Informationen suchen.</p>
+    <p>Heute müssen wir häufig entscheiden, welchen Informationen wir vertrauen können.</p>
+    <p>### Von Lochkarten und Disketten zu Terabytes</p>
+    <p>Als Ingenieur habe ich die Entwicklung der Computertechnik mit besonderem Interesse verfolgt.</p>
+    <p>Ich kenne Lochkarten und Disketten.</p>
+    <p>Lochkarten waren eine frühe Möglichkeit, Daten und Befehle für Maschinen zu speichern. Informationen wurden durch bestimmte Lochmuster dargestellt.</p>
+    <p>Aus heutiger Sicht wirkt das umständlich.</p>
+    <p>Doch damals war es ein wichtiger Schritt in der Entwicklung der automatisierten Datenverarbeitung.</p>
+    <p>Später kamen Disketten. Sie waren klein, transportabel und ermöglichten den Austausch von Daten zwischen Computern.</p>
+    <p>Man musste sie beschriften, ordentlich aufbewahren und darauf achten, dass sie nicht beschädigt wurden.</p>
+    <p>Heute sprechen wir über Gigabytes und Terabytes.</p>
+    <p>Ein kleines Speichermedium kann Datenmengen aufnehmen, für die früher ganze Schränke voller Datenträger notwendig gewesen wären.</p>
+    <p>Die Möglichkeiten sind beeindruckend.</p>
+    <p>Berechnungen, für die man früher viel Zeit benötigte, können heute in Sekunden erledigt werden. Daten lassen sich durchsuchen, vergleichen und analysieren.</p>
+    <p>Doch auch hier gilt: Technik allein ist keine Garantie für Qualität.</p>
+    <p>Ein Computer kann eine Million Zahlen verarbeiten. Er kann aber nicht automatisch entscheiden, welche davon wirklich wichtig sind.</p>
+    <p>Eine große Datenmenge ist noch kein Wissen.</p>
+    <p>Und Wissen allein ist noch keine Weisheit.</p>
+    <p>Vielleicht ist das eine der wichtigsten Erkenntnisse, die ich aus meinem Berufsleben mitgenommen habe.</p>
+    <p>### Vom Dreirad zum Elektroauto</p>
+    <p>Auch die Fortbewegung hat sich verändert.</p>
+    <p>Ich kenne das Dreirad aus der Kindheit, später das Fahrrad und das Moped.</p>
+    <p>Jedes Fahrzeug bedeutete ein Stück mehr Freiheit.</p>
+    <p>Mit dem Fahrrad konnte man weiter fahren als zu Fuß. Das Moped machte die Welt noch größer. Später kamen Autos hinzu, darunter Fahrzeuge mit Dieselmotoren.</p>
+    <p>Ein eigenes Auto bedeutete Unabhängigkeit.</p>
+    <p>Man konnte reisen, Freunde besuchen und berufliche Wege einfacher organisieren.</p>
+    <p>Heute erleben wir den Übergang zu Hybrid- und Elektrofahrzeugen.</p>
+    <p>Die Motoren, die Steuerungssysteme und die gesamte Fahrzeugtechnik haben sich weiterentwickelt.</p>
+    <p>Als Ingenieur finde ich diese Entwicklung faszinierend.</p>
+    <p>Ein modernes Auto ist längst nicht mehr nur eine mechanische Maschine. Es besteht aus zahlreichen elektronischen Systemen, Sensoren und Softwarelösungen, die miteinander kommunizieren.</p>
+    <p>Doch auch hier sollte man nicht jede Neuerung automatisch als die beste Lösung betrachten.</p>
+    <p>Eine technische Entwicklung muss zu den Anforderungen passen.</p>
+    <p>Reichweite, Kosten, Energieversorgung und Infrastruktur spielen eine wichtige Rolle.</p>
+    <p>Ich denke manchmal an das kleine Dreirad zurück.</p>
+    <p>Damals musste ich nur kräftig in die Pedale treten.</p>
+    <p>Heute benötigt man für ein modernes Fahrzeug manchmal ein Handbuch, das dicker ist als die Bedienungsanleitung einer kleinen Fabrik.</p>
+    <p>Vielleicht ist das der Preis des Fortschritts.</p>
+    <p>Aber immerhin muss ich heute nicht mehr selbst treten.</p>
+    <p>### Krankheiten, Krisen und gesellschaftliche Umbrüche</p>
+    <p>Doch die Geschichte eines Menschen besteht nicht nur aus technischen Erfindungen, politischen Veränderungen und schönen Erinnerungen.</p>
+    <p>Sie besteht auch aus schwierigen Zeiten.</p>
+    <p>Krankheiten erinnern uns daran, dass Gesundheit keine Selbstverständlichkeit ist. Krisen zeigen, wie schnell sich ein gewohnter Alltag verändern kann. Und persönliche Schicksalsschläge stellen Fragen, auf die es nicht immer sofort eine Antwort gibt.</p>
+    <p>Ich habe im Laufe meines Lebens erfahren, dass man nicht alles planen kann.</p>
+    <p>Man kann sich Ziele setzen, hart arbeiten und versuchen, seine Zukunft zu gestalten. Doch manchmal kommt das Leben dazwischen und stellt sämtliche Pläne infrage.</p>
+    <p>Dann muss man neu überlegen, neue Kräfte finden und manchmal auch lernen, mit weniger zufrieden zu sein.</p>
+    <p>Ich habe erlebt, wie sich politische Systeme auflösten, wie neue Grenzen entstanden, wie technische Entwicklungen den Alltag veränderten und wie sich die Gesellschaft immer wieder neu orientierte.</p>
+    <p>Später sollte ich auch erfahren, dass der eigene Körper nicht immer so funktioniert, wie man es gerne hätte.</p>
+    <p>Aber eines möchte ich dabei nicht vergessen: Das Leben besteht nicht nur aus dem, was uns widerfährt. Es besteht auch daraus, wie wir darauf reagieren.</p>
+    <p>Man darf traurig sein und trotzdem lachen.</p>
+    <p>Man darf Angst haben und trotzdem Pläne machen.</p>
+    <p>Und man darf einen schlechten Tag haben, ohne gleich das ganze Leben für schlecht zu erklären.</p>
+    <p>Ein Bekannter könnte mich heute fragen:</p>
+    <p>„Na, wie geht es dir?“</p>
+    <p>Ich könnte antworten:</p>
+    <p>„Es gibt bessere Tage.“</p>
+    <p>„Und was machst du dann?“</p>
+    <p>„Ich warte auf einen besseren!“</p>
+    <p>Vielleicht ist das keine besonders tiefgründige Philosophie. Aber manchmal ist ein Lächeln eine ziemlich gute Antwort auf eine schwierige Frage.</p>
+    <p>Ich habe gelernt, dass man nicht jede Herausforderung besiegen muss, um etwas Wertvolles aus ihr mitzunehmen.</p>
+    <p>Manchmal genügt es, weiterzugehen.</p>
+    <p>### Die digitale Revolution – Als Maschinen anfingen, mitzudenken</p>
+    <p>Während ich älter wurde, entwickelte sich die Computertechnik immer schneller.</p>
+    <p>Aus einfachen Rechenmaschinen wurden leistungsfähige Computer. Aus einzelnen Programmen wurden komplexe Systeme. Das Internet verband Menschen, Unternehmen und ganze Kontinente.</p>
+    <p>Die Welt wurde kleiner.</p>
+    <p>Informationen, für deren Beschaffung man früher Bibliotheken, Fachbücher und persönliche Kontakte benötigt hätte, waren plötzlich innerhalb weniger Sekunden verfügbar.</p>
+    <p>Und dann kam eine weitere Entwicklung hinzu: die künstliche Intelligenz.</p>
+    <p>Heute können Maschinen Texte verfassen, Bilder erzeugen, Sprachen übersetzen, Daten analysieren und bei technischen Problemen helfen.</p>
+    <p>Wenn ich an meine Kindheit denke, erscheint mir das beinahe unglaublich.</p>
+    <p>Ein Junge aus Kasachstan, der 1963 geboren wurde, schreibt Jahrzehnte später seine Lebensgeschichte gemeinsam mit einer künstlichen Intelligenz.</p>
+    <p>Das hätte ich damals vermutlich für einen Science-Fiction-Roman gehalten.</p>
+    <p>Vielleicht hätte ich sogar gefragt:</p>
+    <p>„Kann diese Maschine auch Kaffee kochen?“</p>
+    <p>Und die Antwort wäre vermutlich gewesen:</p>
+    <p>„Noch nicht. Aber ich kann dir erklären, wie man eine Kaffeemaschine baut.“</p>
+    <p>Als Ingenieur interessiert mich diese Entwicklung natürlich besonders.</p>
+    <p>Ich sehe darin enorme Möglichkeiten. Gleichzeitig weiß ich, dass jede technische Neuerung Fragen aufwirft.</p>
+    <p>Wer trägt die Verantwortung? Wem gehören die Ergebnisse? Wie zuverlässig sind die Informationen? Und wie verhindern wir, dass Menschen die Fähigkeit verlieren, selbst zu denken?</p>
+    <p>Eine Maschine kann uns unterstützen. Sie kann uns Arbeit abnehmen und neue Perspektiven eröffnen.</p>
+    <p>Aber sie sollte uns nicht die Verantwortung für unser eigenes Leben abnehmen.</p>
+    <p>Vielleicht ist das die wichtigste Grenze, die wir auch im Zeitalter der künstlichen Intelligenz bewahren müssen.</p>
+    <p>### Zwischen zwei Welten – und doch in einer</p>
+    <p>Wenn ich heute auf mein Leben zurückblicke, sehe ich drei große Welten, die mich geprägt haben.</p>
+    <p>Die erste ist Kasachstan.</p>
+    <p>Dort wurde ich geboren. Dort liegen meine Kindheit, meine Jugend und die ersten Erfahrungen, aus denen sich meine Persönlichkeit entwickelte.</p>
+    <p>Die zweite ist Deutschland.<br>Hier begann 1988 ein neuer Lebensabschnitt. Hier musste ich vieles neu lernen, neue Menschen kennenlernen und mir eine neue Zukunft aufbauen.</p>
+    <p>Die dritte ist die digitale Welt.</p>
+    <p>Sie entstand nicht an einem einzigen Tag. Sie entwickelte sich Schritt für Schritt und veränderte schließlich fast jeden Bereich unseres Alltags.</p>
+    <p>Diese drei Welten gehören zu meinem Leben.</p>
+    <p>Ich muss keine davon verleugnen.</p>
+    <p>Kasachstan bleibt meine Herkunft. Deutschland ist der Ort meines neuen Lebens geworden. Und die digitale Welt ist ein Teil der Gegenwart, in der ich heute lebe.</p>
+    <p>Wenn ich an meine Kindheit denke, sehe ich einen Jungen, der den Mond betrachtete und sich vielleicht fragte, wie weit die Welt eigentlich reicht.</p>
+    <p>Heute kann ich mit Menschen auf anderen Kontinenten sprechen, ihre Gesichter sehen und Informationen austauschen, ohne meinen Platz zu verlassen.</p>
+    <p>Damals brauchte man einen Brief, um eine Nachricht über weite Entfernungen zu verschicken.</p>
+    <p>Heute kann ich innerhalb weniger Sekunden eine Nachricht an meine Familie senden.</p>
+    <p>Damals waren Fotos kostbare Erinnerungen in Alben.</p>
+    <p>Heute kann ich Tausende Bilder speichern.</p>
+    <p>Damals musste man Bücher suchen, um Antworten zu finden.</p>
+    <p>Heute kann ich mit einer künstlichen Intelligenz über meine Vergangenheit sprechen.</p>
+    <p>Aber bei all diesen Veränderungen ist eines gleich geblieben:</p>
+    <p>Menschen möchten geliebt werden, sie möchten dazugehören, sie möchten etwas erreichen und sie möchten, dass ihr Leben einen Sinn hat.</p>
+    <p>Keine technische Entwicklung kann diese Wünsche ersetzen.</p>
+    <p>### Ein Blick zurück – und ein Blick nach vorn</p>
+    <p>Wenn ich die Jahre seit 1963 betrachte, erscheint mir mein Leben wie eine lange Reise durch verschiedene Epochen.</p>
+    <p>Ich wurde in einer Welt ohne Internet geboren und lebe heute in einer Welt, in der digitale Systeme beinahe alles miteinander verbinden.</p>
+    <p>Ich wuchs in der Sowjetunion auf und erlebte ihren Zerfall.</p>
+    <p>Ich verließ meine Heimat und begann in Deutschland ein neues Leben.</p>
+    <p>Ich sah, wie sich Telefone, Fernseher, Computer, Fahrzeuge und Kommunikationsmittel veränderten.</p>
+    <p>Ich erlebte politische Krisen, gesellschaftliche Umbrüche und persönliche Herausforderungen.</p>
+    <p>Und während sich die Welt veränderte, wurde ich älter.</p>
+    <p>Manchmal frage ich mich, was ein Mensch eigentlich braucht, um ein erfülltes Leben zu führen.</p>
+    <p>Als Kind glaubte ich vielleicht, dass es Abenteuer, Freiheit und spannende Erlebnisse sein müssten.</p>
+    <p>Als junger Mann dachte ich stärker an Familie, Arbeit und Zukunft.</p>
+    <p>Als Erwachsener wollte ich etwas schaffen, etwas aufbauen und möglichst viel erreichen.</p>
+    <p>Heute sehe ich manches anders.</p>
+    <p>Natürlich sind Erfolge wichtig. Natürlich sind berufliche Leistungen, materielle Sicherheit und persönliche Ziele wertvoll.</p>
+    <p>Aber sie sind nicht alles.</p>
+    <p>Am Ende bleiben die Menschen, mit denen wir unser Leben geteilt haben. Die Gespräche, die uns in Erinnerung bleiben. Die Augenblicke, in denen wir gemeinsam gelacht haben. Und die Erfahrungen, die wir an unsere Kinder und Enkel weitergeben.</p>
+    <p>Vielleicht ist es deshalb wichtig, Geschichten aufzuschreiben.</p>
+    <p>Nicht, weil das eigene Leben außergewöhnlicher wäre als das anderer Menschen.</p>
+    <p>Sondern weil jedes Leben einen eigenen Blick auf die Welt eröffnet.</p>
+    <p>Geschichtsbücher erzählen von Staaten, Kriegen, technischen Erfindungen und politischen Entscheidungen.</p>
+    <p>Doch hinter jeder Jahreszahl stehen Menschen.</p>
+    <p>Hinter dem Zerfall eines Staates stehen Familien, die sich neu orientieren müssen. Hinter einer politischen Grenze stehen Menschen, deren Wege getrennt oder wieder zusammengeführt werden. Hinter einer technischen Erfindung stehen Menschen, die lernen müssen, mit ihren neuen Möglichkeiten umzugehen.</p>
+    <p>Die große Geschichte besteht aus unzähligen kleinen Lebensgeschichten.</p>
+    <p>Meine ist eine davon.</p>
+    <p>Ich möchte meine Erinnerungen festhalten, nicht um in der Vergangenheit stehen zu bleiben, sondern um zu verstehen, wie aus einem Jungen aus Kasachstan der Mensch geworden ist, der heute auf sein Leben zurückblickt.</p>
+    <p>Und vielleicht möchte ich auch meinen Enkeln etwas mitgeben.</p>
+    <p>Sie wachsen in einer Welt auf, in der vieles selbstverständlich erscheint, was für meine Generation noch undenkbar war.</p>
+    <p>Vielleicht werden sie irgendwann selbst zurückblicken und sagen:</p>
+    <p>„Opa, wirklich? Ihr musstet früher tatsächlich warten, bis ein Film entwickelt wurde?“</p>
+    <p>Dann werde ich antworten:</p>
+    <p>„Ja. Und wenn das Foto nichts geworden war, mussten wir eben noch einmal hinfahren!“</p>
+    <p>Vielleicht werden sie lachen.</p>
+    <p>Und genau das wäre schön.</p>
+    <p>Denn Erinnerungen sind nicht nur dafür da, ernst genommen zu werden. Sie dürfen auch Freude machen.</p>
+    <p>### Die Reise ist noch nicht zu Ende</p>
+    <p>Wenn ich heute auf das Jahr 1963 zurückblicke, erkenne ich, wie weit mich das Leben geführt hat.</p>
+    <p>Ich kann die Vergangenheit nicht zurückholen. Die Straßen meiner Kindheit mögen noch existieren, aber die Zeit, in der ich als Junge durch sie lief, ist vergangen.</p>
+    <p>Die Sowjetunion gehört der Geschichte an. Die technischen Geräte meiner Jugend sind vielerorts verschwunden. Viele Menschen, die damals meinen Alltag bestimmten, sind älter geworden oder nicht mehr unter uns.</p>
+    <p>Doch die Vergangenheit ist nicht verschwunden.</p>
+    <p>Sie lebt in meinen Erinnerungen weiter, in den Fotografien, in den Geschichten meiner Familie und in den Erfahrungen, die mich geprägt haben.</p>
+    <p>Vielleicht ist das Schreiben dieses Buches eine weitere Reise.</p>
+    <p>Ich möchte nicht einfach nur Jahreszahlen und Ereignisse aneinanderreihen. Ich möchte Menschen wieder lebendig werden lassen, Gespräche aufschreiben, Situationen schildern und Gefühle sichtbar machen.</p>
+    <p>Manche Geschichten werden lustig sein. Andere werden nachdenklich stimmen. Einige werden von Erfolgen erzählen, andere von Fehlern, Enttäuschungen und schwierigen Entscheidungen.</p>
+    <p>Aber alle gehören zu einem einzigen Leben.</p>
+    <p>Und dieses Leben ist noch nicht nur deshalb abgeschlossen, weil bereits viele Jahre vergangen sind.</p>
+    <p>Solange neue Gedanken entstehen, solange man lachen kann, solange man neugierig bleibt und solange man sich auf einen kommenden Tag freuen kann, gibt es noch etwas zu entdecken.</p>
+    <p>Vielleicht werde ich in einigen Jahren auf diese Zeilen zurückblicken und denken:</p>
+    <p>„Interessant, was ich damals alles geschrieben habe.“</p>
+    <p>Vielleicht werde ich dann mit meiner künstlichen Schreibpartnerin wieder eine neue Geschichte beginnen.</p>
+    <p>Und vielleicht werde ich ihr sagen:</p>
+    <p>„Weißt du was? Das nächste Kapitel wird noch besser!“</p>
+    <p>Denn eines habe ich verstanden:</p>
+    <p>Die Reise durch das Leben endet nicht mit dem Blick zurück.</p>
+    <p>Sie geht weiter, solange wir bereit sind, nach vorn zu schauen.</p>
+    <p>Dieses Kind, das 1963 in Kasachstan geboren wurde, war ich.</p>
+    <p>Und dies ist meine Geschichte.</p>
+    <p>### Spruch zum Abschluss</p>
+    <p>„Wir können die Zeit nicht zurückdrehen, aber wir können ihr einen Sinn geben. Unsere Herkunft schenkt uns Wurzeln, unsere Erfahrungen geben uns Stärke und unsere Neugier hält uns jung. Die Welt darf sich verändern, so viel sie will – solange wir das Lachen nicht verlernen, bleibt das Leben ein Abenteuer. Denn nicht die Jahre machen unsere Geschichte wertvoll, sondern die Menschen, die wir lieben, die Spuren, die wir hinterlassen, und die Geschichten, die wir weitergeben.“</p>
+    <p>Zu den zwei Illustrationen: Die erste gehört zur Kindheit und den Träumen unter dem kasachischen Sternenhimmel. Die zweite bildet den Übergang von der alten zur modernen Welt und den Blick auf die gesamte Lebensreise.</p>
+    <p>Redaktionelle Anmerkung: Dies ist eine literarische Ausarbeitung des Prologs. Die einzelnen Dialoge sind erzählerische Gestaltung, keine behaupteten wörtlichen historischen Zitate. Die persönlichen Ereignisse bleiben dabei die Grundlage.</p>
+    <p>Nicht jeder verstand die Ereignisse auf dieselbe Weise. Doch die Proteste machten deutlich, dass die sowjetische Ordnung nicht so unerschütterlich war, wie sie nach außen erscheinen wollte.</p>
+    <p>Im selben Jahr erschütterte eine andere Katastrophe die Welt.</p>
+    <p>Am 26. April 1986 ereignete sich im Kernkraftwerk Tschernobyl in der Ukraine ein schwerer Reaktorunfall.</p>
+    <p>Ein technischer Versuch endete in einer Katastrophe. Der Reaktorblock 4 wurde zerstört, radioaktive Stoffe gelangten in die Umwelt.</p>
+    <p>Die Gefahr war besonders beunruhigend, weil man sie nicht sehen, riechen oder schmecken konnte.</p>
+    <p>Ein Mensch konnte draußen spazieren gehen und nicht erkennen, ob die Umgebung gefährlich war.</p>
+    <p>Gerade deshalb waren verlässliche Informationen und rechtzeitige Warnungen so wichtig.</p>
+    <p>Tschernobyl zeigte, wie gefährlich es ist, wenn technische Risiken unterschätzt, Sicherheitsregeln vernachlässigt und Informationen zurückgehalten werden.</p>
+    <p>Als Ingenieur habe ich später immer wieder erlebt, welche Verantwortung mit technischer Entwicklung verbunden ist.</p>
+    <p>Eine Maschine kann beeindruckende Leistungen erbringen. Eine Anlage kann kompliziert und hochmodern sein. Doch wenn Sicherheit, Kontrolle und menschliche Verantwortung vernachlässigt werden, kann Technik zur Gefahr werden.</p>
+    <p>Vielleicht war Tschernobyl deshalb auch eine Lektion, die weit über die Kerntechnik hinausging.</p>
+    <p>Fortschritt braucht Verantwortung.</p>
+    <p>Die Ereignisse von Alma-Ata und Tschernobyl waren unterschiedlich. Doch beide zeigten, dass die scheinbare Stabilität eines Systems Risse bekommen hatte.</p>
+    <p>Damals konnte niemand genau wissen, welche Veränderungen noch folgen würden.</p>
+    <p>Die Geschichte war bereits unterwegs.</p>
+    <p>Und ich ahnte nicht, dass ich selbst schon bald eine Entscheidung treffen würde, die mein Leben ebenso grundlegend verändern sollte.</p>
+    <p>### 1988 – Der Abschied von meiner Heimat</p>
+    <p>1988 traf ich eine Entscheidung, die mein Leben in zwei große Abschnitte teilen sollte.</p>
+    <p>Gemeinsam mit meinem Vater, meiner Mutter, meinem Bruder Dimitrie und meiner Oma verließ ich Kasachstan und ging nach Deutschland.</p>
+    <p>Ein einziger Satz. Doch dahinter verbarg sich eine ganze Welt.</p>
+    <p>Eine Heimat zu verlassen bedeutet nicht nur, einen Wohnort aufzugeben. Man verlässt Straßen, deren Verlauf man kennt, vertraute Gesichter, Stimmen, Gerüche und Gewohnheiten. Man lässt Orte zurück, an denen man gelacht, gestritten, gearbeitet und wichtige Entscheidungen getroffen hat.</p>
+    <p>Man nimmt zwar seine Erinnerungen mit, aber nicht die Möglichkeit, jederzeit in die vertraute Umgebung zurückzukehren.</p>
+    <p>Ich erinnere mich an den Gedanken, dass vor uns etwas Neues lag. Wir wussten nicht genau, was uns erwartete. Wir hatten Hoffnungen, aber auch Unsicherheiten.</p>
+    <p>Deutschland war für uns nicht einfach ein anderes Land. Es war eine neue Wirklichkeit.</p>
+    <p>Eine andere Sprache. Andere gesellschaftliche Regeln. Andere Gewohnheiten. Andere Vorstellungen davon, wie man arbeitet, lebt und miteinander umgeht.</p>
+    <p>Man konnte einen Gedanken haben, aber nicht immer die richtigen Worte finden.</p>
+    <p>Man konnte eine Frage stellen wollen, aber musste zunächst überlegen, wie man sie formuliert.</p>
+    <p>Und manchmal verstand man zwar jedes einzelne Wort, aber nicht, was der Gesprächspartner eigentlich meinte.</p>
+    <p>Ich stelle mir eine unserer ersten Begegnungen mit der deutschen Bürokratie vor.</p>
+    <p>„Sie benötigen dieses Formular“, erklärte ein freundlicher Beamter.</p>
+    <p>„Welches Formular?“, fragte ich.</p>
+    <p>„Das Formular, das Sie dafür benötigen.“</p>
+    <p>Ich hätte am liebsten zurückgefragt:</p>
+    <p>„Wenn ich schon wüsste, welches Formular ich benötige, warum sollte ich dann zu Ihnen kommen?“</p>
+    <p>Aber man lernt schnell, dass Humor in einem fremden Land besonders nützlich sein kann. Er öffnet Türen, die mit Sprachkenntnissen allein manchmal verschlossen bleiben.</p>
+    <p>Ein Neuanfang verlangt Geduld. Man muss akzeptieren, dass man nicht alles sofort versteht. Selbstständigkeit bedeutet plötzlich, wieder Fragen stellen zu müssen.</p>
+    <p>Das ist nicht immer angenehm. Aber es ist auch eine Chance.</p>
+    <p>Denn wer bereit ist, etwas Neues zu lernen, bleibt beweglich.</p>
+    <p>Wir gingen diesen Weg als Familie. Jeder musste sich auf seine Weise anpassen. Jeder brachte seine eigenen Erinnerungen und Erwartungen mit.</p>
+    <p>Damals wusste ich nicht, wie viel Kraft mir die Erfahrungen aus meiner bisherigen Lebenszeit später geben würden.</p>
+    <p>Heute sehe ich 1988 als eine der wichtigsten Grenzen meines Lebens.</p>
+    <p>Auf der einen Seite lag meine Kindheit und Jugend in Kasachstan. Auf der anderen begann mein Leben in Deutschland.</p>
+    <p>Doch ich hatte meine Vergangenheit nicht an der Grenze zurückgelassen.</p>
+    <p>Sie kam mit mir.</p>
+    <p>### 1989 und 1991 – Wenn die Welt ihre Gestalt verändert</p>
+    <p>Kaum hatte ich in Deutschland begonnen, mich in der neuen Umgebung zurechtzufinden, veränderte sich Europa auf dramatische Weise.</p>
+    <p>Am 9. November 1989 fiel die Berliner Mauer.</p>
+    <p>Jahrzehntelang hatte sie Berlin und symbolisch ganz Europa geteilt. Familien waren voneinander getrennt worden. Menschen konnten nicht frei entscheiden, wohin sie reisen oder wo sie leben wollten.</p>
+    <p>Dann geschah etwas, das viele zuvor kaum für möglich gehalten hatten.</p>
+    <p>Die Grenzen öffneten sich. Menschen gingen auf die andere Seite. Fremde umarmten sich, Familien fanden wieder zusammen, und Bilder von feiernden Menschen auf der Berliner Mauer gingen um die Welt.</p>
+    <p>Ich betrachtete diese Ereignisse mit einer besonderen Aufmerksamkeit.</p>
+    <p>Ich selbst war gerade aus einem politischen System in ein anderes Land gekommen. Und nun erlebte ich, wie sich die politische Ordnung Europas grundlegend veränderte.</p>
+    <p>Am 3. Oktober 1990 wurde Deutschland wiedervereinigt.</p>
+    <p>Doch die Veränderungen gingen weiter.</p>
+    <p>Am 26. Dezember 1991 wurde die Auflösung der Sowjetunion formal abgeschlossen. Die ehemalige Supermacht existierte nicht mehr. Die Sowjetrepubliken wurden unabhängige Staaten.</p>
+    <p>Auch Kasachstan hatte am 16. Dezember 1991 seine Unabhängigkeit erklärt.</p>
+    <p>Es ist ein eigenartiges Gefühl, wenn ein Land, das einen großen Teil der eigenen Lebensgeschichte geprägt hat, plötzlich zu einem Staat gehört, den es in dieser Form vorher nicht gab.</p>
+    <p>Die Landschaft blieb dieselbe. Die Städte verschwanden nicht. Die Menschen gingen weiterhin zur Arbeit, trafen sich mit Freunden und kümmerten sich um ihre Familien.</p>
+    <p>Aber die politische Wirklichkeit hatte sich verändert.</p>
+    <p>Ich stellte mir vor, wie ein älterer Mann in Kasachstan morgens seine Zeitung las und zu seiner Frau sagte:</p>
+    <p>„Weißt du eigentlich, dass wir jetzt in einem unabhängigen Staat leben?“</p>
+    <p>Sie hätte vielleicht geantwortet:</p>
+    <p>„Das weiß ich. Aber kannst du mir sagen, ob dadurch unser Brot billiger wird?“</p>
+    <p>Manchmal sind die Fragen des Alltags unmittelbarer als die großen historischen Ereignisse.</p>
+    <p>Und doch waren diese Ereignisse gewaltig.</p>
+    <p>Die Sowjetunion, in der ich geboren worden war, existierte nicht mehr. Kasachstan war ein unabhängiger Staat geworden. Deutschland, in dem ich ein neues Leben aufbaute, war wiedervereinigt.</p>
+    <p>Meine persönliche Geschichte und die Weltgeschichte hatten sich auf ungewöhnliche Weise miteinander verbunden.</p>
+    <p>Ich hatte mein altes Land verlassen, während sich seine politische Zukunft neu gestaltete.</p>
+    <p>Deutschland wurde zu dem Ort, an dem ich meine Zukunft aufbaute. Kasachstan blieb der Ort meiner Herkunft.</p>
+    <p>Beides gehörte nun zu mir.</p>
+    <p>### Die 1990er-Jahre – Ein neues Leben beginnt</p>
+    <p>Ein neues Leben beginnt nicht an einem einzigen Tag.</p>
+    <p>Es entsteht Schritt für Schritt.</p>
+    <p>Man lernt die Sprache, findet Arbeit, knüpft Kontakte und entwickelt allmählich ein Gefühl dafür, wie die neue Gesellschaft funktioniert.</p>
+    <p>Manche Dinge versteht man sofort. Andere erst nach Jahren.</p>
+    <p>Es gibt freundliche Menschen, die einem helfen. Es gibt Missverständnisse, die einen zum Nachdenken bringen. Und es gibt Situationen, in denen man sich fragt, warum etwas so kompliziert sein muss.</p>
+    <p>Doch irgendwann merkt man, dass man nicht mehr bei jeder Kleinigkeit überlegen muss.</p>
+    <p>Man kennt die Wege. Man versteht die Abläufe. Man weiß, wen man fragen kann.</p>
+    <p>Aus einer fremden Umgebung wird eine vertraute Lebenswelt.</p>
+    <p>Dabei entdeckt man etwas Wichtiges: Menschen sind sich oft ähnlicher, als ihre unterschiedlichen Lebensweisen vermuten lassen.</p>
+    <p>Sie möchten ihre Familien schützen, ihren Kindern eine gute Zukunft ermöglichen, eine sinnvolle Arbeit finden und ein Leben führen, in dem sie sich sicher fühlen.</p>
+    <p>Die Sprachen sind verschieden. Die Essgewohnheiten vielleicht auch. Aber die Wünsche nach Glück, Gesundheit und Anerkennung sind überall verständlich.</p>
+    <p>Ich musste nicht aufhören, Kasache zu sein, um in Deutschland anzukommen.</p>
+    <p>Und ich musste meine Vergangenheit nicht verleugnen, um eine Zukunft aufzubauen.</p>
+    <p>Im Laufe der Jahre entstand eine Verbindung zwischen zwei Welten.</p>
+    <p>Eine Welt hatte mir meine Wurzeln gegeben. Die andere eröffnete mir neue Möglichkeiten.</p>
+    <p>### Vom Wählscheibentelefon zum Smartphone</p>
+    <p>Wenn ich heute mein Smartphone in die Hand nehme, muss ich manchmal über die Entwicklung der letzten Jahrzehnte staunen.</p>
+    <p>Ich kenne noch das Telefon mit Wählscheibe.</p>
+    <p>Wer jemanden anrufen wollte, nahm den Hörer ab und wählte die Telefonnummer Ziffer für Ziffer. Wenn die Leitung besetzt war, musste man warten. Wenn niemand abnahm, versuchte man es später erneut.</p>
+    <p>Es gab keine Kontaktliste, keine Videotelefonie und keine Möglichkeit, einfach ein Foto zu verschicken.</p>
+    <p>Manchmal war schon das Telefonieren selbst ein kleines Abenteuer.</p>
+    <p>Heute reicht ein Fingertipp.</p>
+    <p>Ich kann mit Menschen sprechen, die Tausende Kilometer entfernt leben. Ich sehe ihr Gesicht, höre ihre Stimme und kann ihnen innerhalb weniger Sekunden Bilder oder Dokumente schicken.</p>
+    <p>Ein Smartphone ist inzwischen Telefon, Fotoapparat, Kalender, Navigationsgerät, Musikspieler, Zeitung, Bibliothek und vieles mehr.</p>
+    <p>Früher hätte man für diese Funktionen eine ganze Sammlung unterschiedlicher Geräte benötigt.</p>
+    <p>Aber ich frage mich manchmal, ob wir durch diese ständige Erreichbarkeit wirklich näher zusammengekommen sind.</p>
+    <p>Wir können jederzeit Nachrichten verschicken. Trotzdem fehlt manchmal die Zeit für ein richtiges Gespräch.</p>
+    <p>Ein kurzer Anruf mit den Worten „Wie geht es dir?“ ist nicht automatisch ein Zeichen dafür, dass man sich wirklich für die Antwort interessiert.</p>
+    <p>Die Technik kann eine Verbindung herstellen.</p>
+    <p>Was wir daraus machen, bleibt unsere Aufgabe.</p>
+    <p>### Von Diafilmen und Fotoalben zu Tausenden digitalen Bildern</p>
+    <p>Ich kenne noch Diafilme und Fotoalben.</p>
+    <p>Damals überlegte man genau, wann man auf den Auslöser drückte. Ein Film hatte nur eine begrenzte Anzahl von Aufnahmen. Danach musste er entwickelt werden.</p>
+    <p>Manchmal war die Vorfreude auf die fertigen Bilder größer als das Ergebnis.</p>
+    <p>Auf einem Foto hatte jemand die Augen geschlossen, auf einem anderen war der Kopf abgeschnitten. Und manchmal war ausgerechnet das Bild unscharf, auf das man sich besonders gefreut hatte.</p>
+    <p>Doch es gab auch diese besonderen Aufnahmen, die über Jahrzehnte erhalten blieben.</p>
+    <p>Diaabende waren etwas Besonderes.</p>
+    <p>Man verdunkelte das Zimmer, stellte den Projektor auf und warf die Bilder an die Wand.</p>
+    <p>Plötzlich waren die alten Zeiten wieder da.</p>
+    <p>Ein Familienmitglied erkannte jemanden auf einem Bild.</p>
+    <p>„Schau mal, das ist doch Dimitrie!“</p>
+    <p>„Nein, das ist nicht Dimitrie. Der hatte damals noch viel mehr Haare!“</p>
+    <p>„Na, dann muss es wohl jemand anderes gewesen sein.“</p>
+    <p>Und schon begann eine Diskussion, die manchmal länger dauerte als der eigentliche Diaabend.</p>
+    <p>Heute können wir mit dem Smartphone innerhalb weniger Minuten Hunderte Bilder aufnehmen.</p>
+    <p>Wir fotografieren Reisen, Familienfeiern, Landschaften, unsere Enkel, Haustiere und manchmal sogar unser Mittagessen.</p>
+    <p>Die Speicherkapazität scheint beinahe unbegrenzt.</p>
+    <p>Doch damit entsteht ein neues Problem: Wer soll all diese Bilder später wiederfinden?</p>
+    <p>Man hat Tausende Fotos und sucht ausgerechnet jenes eine, das man gerade zeigen möchte.</p>
+    <p>Die Digitalisierung macht Erinnerungen leichter zugänglich. Sie macht sie aber nicht automatisch unvergänglich.</p>
+    <p>Ein gedrucktes Foto kann Jahrzehnte in einer Schublade liegen. Eine digitale Datei braucht geeignete Speichermedien, Sicherungskopien und gelegentliche Pflege.</p>
+    <p>Vielleicht ist deshalb nicht die Anzahl der Bilder entscheidend.</p>
+    <p>Wichtiger ist, dass wir die Geschichten dahinter bewahren.</p>
+    <p>Ein Foto zeigt einen Augenblick.</p>
+    <p>Eine Erinnerung erzählt, was dieser Augenblick für uns bedeutet hat.</p>
+    <p>### Von Vinylplatten und Kassetten zur Musik überall</p>
+    <p>Auch die Musik hat in meinem Leben eine erstaunliche Reise hinter sich.</p>
+    <p>Ich kenne Vinylplatten, die auf einem Plattenspieler abgespielt wurden.</p>
+    <p>Man nahm die Schallplatte aus der Hülle, legte sie auf den Plattenteller und setzte vorsichtig die Nadel auf.</p>
+    <p>Das war ein kleines Ritual.</p>
+    <p>Später kamen Kassetten hinzu. Man konnte Musik aufnehmen, eigene Zusammenstellungen herstellen und seine Lieblingslieder mitnehmen.</p>
+    <p>Wenn man ein bestimmtes Lied hören wollte, musste man vorspulen oder zurückspulen.</p>
+    <p>Manchmal landete man genau an der richtigen Stelle. Manchmal hörte man erst einmal ein Stück, das man gar nicht gesucht hatte.</p>
+    <p>Heute würde man vermutlich sagen: eine etwas umständliche Suchfunktion.</p>
+    <p>Aber sie funktionierte.</p>
+    <p>Heute ist Musik praktisch überall verfügbar. Ein Smartphone genügt, um Lieder aus aller Welt abzuspielen.</p>
+    <p>Die Auswahl ist riesig.</p>
+    <p>Doch ich glaube, dass sich nicht alles verändert hat.</p>
+    <p>Ein Lied kann uns noch immer an einen Menschen erinnern, an eine Reise, an die Jugend oder an einen besonderen Abend.</p>
+    <p>Manchmal reichen die ersten drei Töne, und plötzlich ist man wieder zwanzig Jahre jünger.</p>
+    <p>Die Technik hat sich verändert.</p>
+    <p>Die Gefühle sind geblieben.</p>
+    <p>### Vom handgeschriebenen Brief zu E-Mail und WhatsApp</p>
+    <p>Ich kenne noch die Zeit der handgeschriebenen Briefe.</p>
+    <p>Man nahm Papier und Stift, überlegte sich seine Worte, schrieb die Adresse auf den Umschlag und brachte den Brief zur Post.</p>
+    <p>Dann begann das Warten.</p>
+    <p>Manchmal dauerte es mehrere Tage, bis die Antwort kam.</p>
+    <p>Und wenn sie endlich im Briefkasten lag, war das ein besonderer Moment.</p>
+    <p>Ein Brief hatte etwas Persönliches. Man erkannte die Handschrift des Absenders, die Art, wie er bestimmte Buchstaben formte, und manchmal sogar seine Stimmung.</p>
+    <p>Heute schreiben wir E-Mails und WhatsApp-Nachrichten.</p>
+    <p>Eine Nachricht erreicht den Empfänger fast augenblicklich.</p>
+    <p>Das ist besonders wertvoll für Familien, die über verschiedene Länder verteilt leben.</p>
+    <p>Doch manchmal vermisse ich die Langsamkeit der alten Kommunikation.</p>
+    <p>Nicht das Warten auf die Post selbst, sondern die Aufmerksamkeit, die mit einem Brief verbunden war.</p>
+    <p>Man setzte sich hin und schrieb bewusst an einen Menschen.</p>
+    <p>Heute kann man in einer Minute zehn Nachrichten verschicken. Aber Geschwindigkeit ist nicht dasselbe wie Nähe.</p>
+    <p>Vielleicht sollten wir deshalb gelegentlich wieder einen Brief schreiben.</p>
+    <p>Nicht, weil die moderne Technik schlecht wäre, sondern weil manche Gedanken mehr Zeit verdienen.</p>
+    <p>### Vom Schwarz-Weiß-Fernsehen zur digitalen Bilderwelt</p>
+    <p>Ich kenne noch das Schwarz-Weiß-Fernsehen.</p>
+    <p>Die Geräte waren groß, die Bildschirme klein und die Programmauswahl begrenzt.</p>
+    <p>Wenn eine interessante Sendung angekündigt war, musste man rechtzeitig einschalten.</p>
+    <p>Es gab keine Möglichkeit, einfach zurückzuspulen oder eine Sendung später anzusehen.</p>
+    <p>Man richtete seinen Tagesablauf manchmal nach dem Fernsehprogramm.</p>
+    <p>Mit dem Farbfernsehen wurde die Welt auf dem Bildschirm lebendiger. Später kamen Videorekorder, Satellitenfernsehen und schließlich digitale Streamingdienste.</p>
+    <p>Heute können wir Filme und Dokumentationen in einer Qualität sehen, die früher kaum vorstellbar gewesen wäre.</p>
+    <p>Doch auch hier gibt es eine neue Herausforderung.</p>
+    <p>Noch nie standen so viele Informationen zur Verfügung. Und noch nie war es so wichtig, zwischen Wahrheit, Meinung und Manipulation zu unterscheiden.</p>
+    <p>Ein überzeugendes Video beweist nicht automatisch, dass eine Geschichte stimmt.</p>
+    <p>Eine gut formulierte Nachricht ist nicht zwangsläufig zuverlässig.</p>
+    <p>Je leistungsfähiger die Technik wird, desto wichtiger wird unser eigenes Urteilsvermögen.</p>
+    <p>Früher mussten wir Informationen suchen.</p>
+    <p>Heute müssen wir häufig entscheiden, welchen Informationen wir vertrauen können.</p>
+    <p>### Von Lochkarten und Disketten zu Terabytes</p>
+    <p>Als Ingenieur habe ich die Entwicklung der Computertechnik mit besonderem Interesse verfolgt.</p>
+    <p>Ich kenne Lochkarten und Disketten.</p>
+    <p>Lochkarten waren eine frühe Möglichkeit, Daten und Befehle für Maschinen zu speichern. Informationen wurden durch bestimmte Lochmuster dargestellt.</p>
+    <p>Aus heutiger Sicht wirkt das umständlich.</p>
+    <p>Doch damals war es ein wichtiger Schritt in der Entwicklung der automatisierten Datenverarbeitung.</p>
+    <p>Später kamen Disketten. Sie waren klein, transportabel und ermöglichten den Austausch von Daten zwischen Computern.</p>
+    <p>Man musste sie beschriften, ordentlich aufbewahren und darauf achten, dass sie nicht beschädigt wurden.</p>
+    <p>Heute sprechen wir über Gigabytes und Terabytes.</p>
+    <p>Ein kleines Speichermedium kann Datenmengen aufnehmen, für die früher ganze Schränke voller Datenträger notwendig gewesen wären.</p>
+    <p>Die Möglichkeiten sind beeindruckend.</p>
+    <p>Berechnungen, für die man früher viel Zeit benötigte, können heute in Sekunden erledigt werden. Daten lassen sich durchsuchen, vergleichen und analysieren.</p>
+    <p>Doch auch hier gilt: Technik allein ist keine Garantie für Qualität.</p>
+    <p>Ein Computer kann eine Million Zahlen verarbeiten. Er kann aber nicht automatisch entscheiden, welche davon wirklich wichtig sind.</p>
+    <p>Eine große Datenmenge ist noch kein Wissen.</p>
+    <p>Und Wissen allein ist noch keine Weisheit.</p>
+    <p>Vielleicht ist das eine der wichtigsten Erkenntnisse, die ich aus meinem Berufsleben mitgenommen habe.</p>
+    <p>### Vom Dreirad zum Elektroauto</p>
+    <p>Auch die Fortbewegung hat sich verändert.</p>
+    <p>Ich kenne das Dreirad aus der Kindheit, später das Fahrrad und das Moped.</p>
+    <p>Jedes Fahrzeug bedeutete ein Stück mehr Freiheit.</p>
+    <p>Mit dem Fahrrad konnte man weiter fahren als zu Fuß. Das Moped machte die Welt noch größer. Später kamen Autos hinzu, darunter Fahrzeuge mit Dieselmotoren.</p>
+    <p>Ein eigenes Auto bedeutete Unabhängigkeit.</p>
+    <p>Man konnte reisen, Freunde besuchen und berufliche Wege einfacher organisieren.</p>
+    <p>Heute erleben wir den Übergang zu Hybrid- und Elektrofahrzeugen.</p>
+    <p>Die Motoren, die Steuerungssysteme und die gesamte Fahrzeugtechnik haben sich weiterentwickelt.</p>
+    <p>Als Ingenieur finde ich diese Entwicklung faszinierend.</p>
+    <p>Ein modernes Auto ist längst nicht mehr nur eine mechanische Maschine. Es besteht aus zahlreichen elektronischen Systemen, Sensoren und Softwarelösungen, die miteinander kommunizieren.</p>
+    <p>Doch auch hier sollte man nicht jede Neuerung automatisch als die beste Lösung betrachten.</p>
+    <p>Eine technische Entwicklung muss zu den Anforderungen passen.</p>
+    <p>Reichweite, Kosten, Energieversorgung und Infrastruktur spielen eine wichtige Rolle.</p>
+    <p>Ich denke manchmal an das kleine Dreirad zurück.</p>
+    <p>Damals musste ich nur kräftig in die Pedale treten.</p>
+    <p>Heute benötigt man für ein modernes Fahrzeug manchmal ein Handbuch, das dicker ist als die Bedienungsanleitung einer kleinen Fabrik.</p>
+    <p>Vielleicht ist das der Preis des Fortschritts.</p>
+    <p>Aber immerhin muss ich heute nicht mehr selbst treten.</p>
+    <p>### Krankheiten, Krisen und gesellschaftliche Umbrüche</p>
+    <p>Doch die Geschichte eines Menschen besteht nicht nur aus technischen Erfindungen, politischen Veränderungen und schönen Erinnerungen.</p>
+    <p>Sie besteht auch aus schwierigen Zeiten.</p>
+    <p>Krankheiten erinnern uns daran, dass Gesundheit keine Selbstverständlichkeit ist. Krisen zeigen, wie schnell sich ein gewohnter Alltag verändern kann. Und persönliche Schicksalsschläge stellen Fragen, auf die es nicht immer sofort eine Antwort gibt.</p>
+    <p>Ich habe im Laufe meines Lebens erfahren, dass man nicht alles planen kann.</p>
+    <p>Man kann sich Ziele setzen, hart arbeiten und versuchen, seine Zukunft zu gestalten. Doch manchmal kommt das Leben dazwischen und stellt sämtliche Pläne infrage.</p>
+    <p>Dann muss man neu überlegen, neue Kräfte finden und manchmal auch lernen, mit weniger zufrieden zu sein.</p>
+    <p>Ich habe erlebt, wie sich politische Systeme auflösten, wie neue Grenzen entstanden, wie technische Entwicklungen den Alltag veränderten und wie sich die Gesellschaft immer wieder neu orientierte.</p>
+    <p>Später sollte ich auch erfahren, dass der eigene Körper nicht immer so funktioniert, wie man es gerne hätte.</p>
+    <p>Aber eines möchte ich dabei nicht vergessen: Das Leben besteht nicht nur aus dem, was uns widerfährt. Es besteht auch daraus, wie wir darauf reagieren.</p>
+    <p>Man darf traurig sein und trotzdem lachen.</p>
+    <p>Man darf Angst haben und trotzdem Pläne machen.</p>
+    <p>Und man darf einen schlechten Tag haben, ohne gleich das ganze Leben für schlecht zu erklären.</p>
+    <p>Ein Bekannter könnte mich heute fragen:</p>
+    <p>„Na, wie geht es dir?“</p>
+    <p>Ich könnte antworten:</p>
+    <p>„Es gibt bessere Tage.“</p>
+    <p>„Und was machst du dann?“</p>
+    <p>„Ich warte auf einen besseren!“</p>
+    <p>Vielleicht ist das keine besonders tiefgründige Philosophie. Aber manchmal ist ein Lächeln eine ziemlich gute Antwort auf eine schwierige Frage.</p>
+    <p>Ich habe gelernt, dass man nicht jede Herausforderung besiegen muss, um etwas Wertvolles aus ihr mitzunehmen.</p>
+    <p>Manchmal genügt es, weiterzugehen.</p>
+    <p>### Die digitale Revolution – Als Maschinen anfingen, mitzudenken</p>
+    <p>Während ich älter wurde, entwickelte sich die Computertechnik immer schneller.</p>
+    <p>Aus einfachen Rechenmaschinen wurden leistungsfähige Computer. Aus einzelnen Programmen wurden komplexe Systeme. Das Internet verband Menschen, Unternehmen und ganze Kontinente.</p>
+    <p>Die Welt wurde kleiner.</p>
+    <p>Informationen, für deren Beschaffung man früher Bibliotheken, Fachbücher und persönliche Kontakte benötigt hätte, waren plötzlich innerhalb weniger Sekunden verfügbar.</p>
+    <p>Und dann kam eine weitere Entwicklung hinzu: die künstliche Intelligenz.</p>
+    <p>Heute können Maschinen Texte verfassen, Bilder erzeugen, Sprachen übersetzen, Daten analysieren und bei technischen Problemen helfen.</p>
+    <p>Wenn ich an meine Kindheit denke, erscheint mir das beinahe unglaublich.</p>
+    <p>Ein Junge aus Kasachstan, der 1963 geboren wurde, schreibt Jahrzehnte später seine Lebensgeschichte gemeinsam mit einer künstlichen Intelligenz.</p>
+    <p>Das hätte ich damals vermutlich für einen Science-Fiction-Roman gehalten.</p>
+    <p>Vielleicht hätte ich sogar gefragt:</p>
+    <p>„Kann diese Maschine auch Kaffee kochen?“</p>
+    <p>Und die Antwort wäre vermutlich gewesen:</p>
+    <p>„Noch nicht. Aber ich kann dir erklären, wie man eine Kaffeemaschine baut.“</p>
+    <p>Als Ingenieur interessiert mich diese Entwicklung natürlich besonders.</p>
+    <p>Ich sehe darin enorme Möglichkeiten. Gleichzeitig weiß ich, dass jede technische Neuerung Fragen aufwirft.</p>
+    <p>Wer trägt die Verantwortung? Wem gehören die Ergebnisse? Wie zuverlässig sind die Informationen? Und wie verhindern wir, dass Menschen die Fähigkeit verlieren, selbst zu denken?</p>
+    <p>Eine Maschine kann uns unterstützen. Sie kann uns Arbeit abnehmen und neue Perspektiven eröffnen.</p>
+    <p>Aber sie sollte uns nicht die Verantwortung für unser eigenes Leben abnehmen.</p>
+    <p>Vielleicht ist das die wichtigste Grenze, die wir auch im Zeitalter der künstlichen Intelligenz bewahren müssen.</p>
+    <p>### Zwischen zwei Welten – und doch in einer</p>
+    <p>Wenn ich heute auf mein Leben zurückblicke, sehe ich drei große Welten, die mich geprägt haben.</p>
+    <p>Die erste ist Kasachstan.</p>
+    <p>Dort wurde ich geboren. Dort liegen meine Kindheit, meine Jugend und die ersten Erfahrungen, aus denen sich meine Persönlichkeit entwickelte.</p>
+    <p>Die zweite ist Deutschland.</p>
+    <p>Hier begann 1988 ein neuer Lebensabschnitt. Hier musste ich vieles neu lernen, neue Menschen kennenlernen und mir eine neue Zukunft aufbauen.</p>
+    <p>Die dritte ist die digitale Welt.</p>
+    <p>Sie entstand nicht an einem einzigen Tag. Sie entwickelte sich Schritt für Schritt und veränderte schließlich fast jeden Bereich unseres Alltags.</p>
+    <p>Diese drei Welten gehören zu meinem Leben.</p>
+    <p>Ich muss keine davon verleugnen.</p>
+    <p>Kasachstan bleibt meine Herkunft. Deutschland ist der Ort meines neuen Lebens geworden. Und die digitale Welt ist ein Teil der Gegenwart, in der ich heute lebe.</p>
+    <p>Wenn ich an meine Kindheit denke, sehe ich einen Jungen, der den Mond betrachtete und sich vielleicht fragte, wie weit die Welt eigentlich reicht.</p>
+    <p>Heute kann ich mit Menschen auf anderen Kontinenten sprechen, ihre Gesichter sehen und Informationen austauschen, ohne meinen Platz zu verlassen.</p>
+    <p>Damals brauchte man einen Brief, um eine Nachricht über weite Entfernungen zu verschicken.</p>
+    <p>Heute kann ich innerhalb weniger Sekunden eine Nachricht an meine Familie senden.</p>
+    <p>Damals waren Fotos kostbare Erinnerungen in Alben.</p>
+    <p>Heute kann ich Tausende Bilder speichern.</p>
+    <p>Damals musste man Bücher suchen, um Antworten zu finden.</p>
+    <p>Heute kann ich mit einer künstlichen Intelligenz über meine Vergangenheit sprechen.</p>
+    <p>Aber bei all diesen Veränderungen ist eines gleich geblieben:</p>
+    <p>Menschen möchten geliebt werden, sie möchten dazugehören, sie möchten etwas erreichen und sie möchten, dass ihr Leben einen Sinn hat.</p>
+    <p>Keine technische Entwicklung kann diese Wünsche ersetzen.</p>
+    <p>### Ein Blick zurück – und ein Blick nach vorn</p>
+    <p>Wenn ich die Jahre seit 1963 betrachte, erscheint mir mein Leben wie eine lange Reise durch verschiedene Epochen.</p>
+    <p>Ich wurde in einer Welt ohne Internet geboren und lebe heute in einer Welt, in der digitale Systeme beinahe alles miteinander verbinden.</p>
+    <p>Ich wuchs in der Sowjetunion auf und erlebte ihren Zerfall.</p>
+    <p>Ich verließ meine Heimat und begann in Deutschland ein neues Leben.</p>
+    <p>Ich sah, wie sich Telefone, Fernseher, Computer, Fahrzeuge und Kommunikationsmittel veränderten.</p>
+    <p>Ich erlebte politische Krisen, gesellschaftliche Umbrüche und persönliche Herausforderungen.</p>
+    <p>Und während sich die Welt veränderte, wurde ich älter.</p>
+    <p>Manchmal frage ich mich, was ein Mensch eigentlich braucht, um ein erfülltes Leben zu führen.</p>
+    <p>Als Kind glaubte ich vielleicht, dass es Abenteuer, Freiheit und spannende Erlebnisse sein müssten.</p>
+    <p>Als junger Mann dachte ich stärker an Familie, Arbeit und Zukunft.</p>
+    <p>Als Erwachsener wollte ich etwas schaffen, etwas aufbauen und möglichst viel erreichen.</p>
+    <p>Heute sehe ich manches anders.</p>
+    <p>Natürlich sind Erfolge wichtig. Natürlich sind berufliche Leistungen, materielle Sicherheit und persönliche Ziele wertvoll.</p>
+    <p>Aber sie sind nicht alles.</p>
+    <p>Am Ende bleiben die Menschen, mit denen wir unser Leben geteilt haben. Die Gespräche, die uns in Erinnerung bleiben. Die Augenblicke, in denen wir gemeinsam gelacht haben. Und die Erfahrungen, die wir an unsere Kinder und Enkel weitergeben.</p>
+    <p>Vielleicht ist es deshalb wichtig, Geschichten aufzuschreiben.</p>
+    <p>Nicht, weil das eigene Leben außergewöhnlicher wäre als das anderer Menschen.</p>
+    <p>Sondern weil jedes Leben einen eigenen Blick auf die Welt eröffnet.</p>
+    <p>Geschichtsbücher erzählen von Staaten, Kriegen, technischen Erfindungen und politischen Entscheidungen.</p>
+    <p>Doch hinter jeder Jahreszahl stehen Menschen.</p>
+    <p>Hinter dem Zerfall eines Staates stehen Familien, die sich neu orientieren müssen. Hinter einer politischen Grenze stehen Menschen, deren Wege getrennt oder wieder zusammengeführt werden. Hinter einer technischen Erfindung stehen Menschen, die lernen müssen, mit ihren neuen Möglichkeiten umzugehen.</p>
+    <p>Die große Geschichte besteht aus unzähligen kleinen Lebensgeschichten.</p>
+    <p>Meine ist eine davon.</p>
+    <p>Ich möchte meine Erinnerungen festhalten, nicht um in der Vergangenheit stehen zu bleiben, sondern um zu verstehen, wie aus einem Jungen aus Kasachstan der Mensch geworden ist, der heute auf sein Leben zurückblickt.</p>
+    <p>Und vielleicht möchte ich auch meinen Enkeln etwas mitgeben.</p>
+    <p>Sie wachsen in einer Welt auf, in der vieles selbstverständlich erscheint, was für meine Generation noch undenkbar war.</p>
+    <p>Vielleicht werden sie irgendwann selbst zurückblicken und sagen:</p>
+    <p>„Opa, wirklich? Ihr musstet früher tatsächlich warten, bis ein Film entwickelt wurde?“</p>
+    <p>Dann werde ich antworten:</p>
+    <p>„Ja. Und wenn das Foto nichts geworden war, mussten wir eben noch einmal hinfahren!“</p>
+    <p>Vielleicht werden sie lachen.</p>
+    <p>Und genau das wäre schön.</p>
+    <p>Denn Erinnerungen sind nicht nur dafür da, ernst genommen zu werden. Sie dürfen auch Freude machen.</p>
+    <p>### Die Reise ist noch nicht zu Ende</p>
+    <p>Wenn ich heute auf das Jahr 1963 zurückblicke, erkenne ich, wie weit mich das Leben geführt hat.</p>
+    <p>Ich kann die Vergangenheit nicht zurückholen. Die Straßen meiner Kindheit mögen noch existieren, aber die Zeit, in der ich als Junge durch sie lief, ist vergangen.</p>
+    <p>Die Sowjetunion gehört der Geschichte an. Die technischen Geräte meiner Jugend sind vielerorts verschwunden. Viele Menschen, die damals meinen Alltag bestimmten, sind älter geworden oder nicht mehr unter uns.</p>
+    <p>Doch die Vergangenheit ist nicht verschwunden.</p>
+    <p>Sie lebt in meinen Erinnerungen weiter, in den Fotografien, in den Geschichten meiner Familie und in den Erfahrungen, die mich geprägt haben.</p>
+    <p>Vielleicht ist das Schreiben dieses Buches eine weitere Reise.</p>
+    <p>Ich möchte nicht einfach nur Jahreszahlen und Ereignisse aneinanderreihen. Ich möchte Menschen wieder lebendig werden lassen, Gespräche aufschreiben, Situationen schildern und Gefühle sichtbar machen.</p>
+    <p>Manche Geschichten werden lustig sein. Andere werden nachdenklich stimmen. Einige werden von Erfolgen erzählen, andere von Fehlern, Enttäuschungen und schwierigen Entscheidungen.</p>
+    <p>Aber alle gehören zu einem einzigen Leben.</p>
+    <p>Und dieses Leben ist noch nicht nur deshalb abgeschlossen, weil bereits viele Jahre vergangen sind.</p>
+    <p>Solange neue Gedanken entstehen, solange man lachen kann, solange man neugierig bleibt und solange man sich auf einen kommenden Tag freuen kann, gibt es noch etwas zu entdecken.</p>
+    <p>Vielleicht werde ich in einigen Jahren auf diese Zeilen zurückblicken und denken:</p>
+    <p>„Interessant, was ich damals alles geschrieben habe.“</p>
+    <p>Vielleicht werde ich dann mit meiner künstlichen Schreibpartnerin wieder eine neue Geschichte beginnen.</p>
+    <p>Und vielleicht werde ich ihr sagen:</p>
+    <p>„Weißt du was? Das nächste Kapitel wird noch besser!“</p>
+    <p>Denn eines habe ich verstanden:</p>
+    <p>Die Reise durch das Leben endet nicht mit dem Blick zurück.</p>
+    <p>Sie geht weiter, solange wir bereit sind, nach vorn zu schauen.</p>
+    <p>Dieses Kind, das 1963 in Kasachstan geboren wurde, war ich.</p>
+    <p>Und dies ist meine Geschichte.</p>
+    <p>### Spruch zum Abschluss</p>
+    <p>„Wir können die Zeit nicht zurückdrehen, aber wir können ihr einen Sinn geben. Unsere Herkunft schenkt uns Wurzeln, unsere Erfahrungen geben uns Stärke und unsere Neugier hält uns jung. Die Welt darf sich verändern, so viel sie will – solange wir das Lachen nicht verlernen, bleibt das Leben ein Abenteuer. Denn nicht die Jahre machen unsere Geschichte wertvoll, sondern die Menschen, die wir lieben, die Spuren, die wir hinterlassen, und die Geschichten, die wir weitergeben.“</p>
+    <p>Zu den zwei Illustrationen: Die erste gehört zur Kindheit und den Träumen unter dem kasachischen Sternenhimmel. Die zweite bildet den Übergang von der alten zur modernen Welt und den Blick auf die gesamte Lebensreise.</p>
+    <p>Redaktionelle Anmerkung: Dies ist eine literarische Ausarbeitung des Prologs. Die einzelnen Dialoge sind erzählerische Gestaltung, keine behaupteten wörtlichen historischen Zitate. Die persönlichen Ereignisse bleiben dabei die Grundlage.</p>
+    </article>
+  </main>
+  <script>
+    (function(){
+      var m = document.querySelector('main'), s = 19;
+      document.getElementById('btnMinus').onclick = function(){ s = Math.max(15, s - 2); m.style.fontSize = s + 'px'; };
+      document.getElementById('btnPlus').onclick = function(){ s = Math.min(28, s + 2); m.style.fontSize = s + 'px'; };
+      document.getElementById('btnModus').onclick = function(){ document.body.classList.toggle('papier'); };
+    })();
+  </script>
+</body>
+</html>

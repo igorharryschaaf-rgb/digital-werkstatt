@@ -5,18 +5,74 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Digital-Werkstatt</title>
   <style>
-    body { font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { color: #1a56db; }
-    .karte { background: #f4f6f8; padding: 16px 20px; border-radius: 10px; margin: 16px 0; }
+    body {
+      font-family: sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background-color: #fafafa;
+    }
+    h1 {
+      color: #1a56db;
+      margin-bottom: 8px;
+    }
+    .karte {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      border: 1px solid #e5e7eb;
+    }
+    .preis-box {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e40af;
+      font-weight: bold;
+      padding: 6px 14px;
+      border-radius: 8px;
+      margin: 10px 0 14px 0;
+    }
+    .auswahl {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .knopf {
+      display: inline-block;
+      background: #1a56db;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .knopf:hover {
+      background: #1e40af;
+    }
   </style>
 </head>
 <body>
   <h1>Willkommen in der Digital-Werkstatt</h1>
-  <p>Hier entstehen mein Buch und verschiedene kleine Apps – alles an einem Ort.</p>
+  <p>Hier entstehen meine Geschichten und verschiedene kleine Apps – alles an einem Ort.</p>
+
   <div class="karte">
-    <h2>📖 Mein Buch</h2>
-    <p>Bald verfügbar zum Lesen, Hören und Downloaden.</p>
+    <h2>📖 Geschichte 01 (Beispiel)</h2>
+    <p>Kurze Beschreibung der ersten Geschichte.</p>
+
+    <!-- 1. Zuerst der Preis -->
+    <div class="preis-box">Preis: 1 €</div>
+
+    <!-- 2. Danach die Auswahl -->
+    <div class="auswahl">
+      <a class="knopf" href="#">📖 Lesen</a>
+      <a class="knopf" href="#">🎧 Hören</a>
+      <a class="knopf" href="#">📄 PDF Download</a>
+    </div>
   </div>
+
   <div class="karte">
     <h2>🛠️ Apps & Themen-Seiten</h2>
     <p>Hier folgen meine nächsten Web-Apps und Projekte.</p>

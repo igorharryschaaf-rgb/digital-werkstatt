@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geschichte – Digital-Werkstatt</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #2b4c7e;
+      --btn-bg: #f8fafc;
+    }
+    body.sepia {
+      --bg: #efe9dc;
+      --paper: #fbf7ef;
+      --text: #2c241b;
+      --muted: #6f6253;
+      --line: #dfd5c3;
+      --accent: #5c4328;
+      --btn-bg: #f3ece0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.8;
+      padding: 24px 16px 64px;
+    }
+    .leiste {
+      max-width: 72ch;
+      margin: 0 auto 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+    }
+    .leiste a,
+    .leiste button {
+      color: var(--accent);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 6px 11px;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 0.84rem;
+    }
+    .leiste button:hover,
+    .leiste a:hover {
+      background: var(--btn-bg);
+    }
+    .werkzeuge {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    article {
+      max-width: 72ch;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 36px 28px 44px;
+    }
+    @media (min-width: 768px) {
+      article {
+        padding: 48px 56px 56px;
+      }
+    }
+    .meta-kopf {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 28px;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 1.25em;
+      font-size: clamp(1.05rem, 1.3vw, 1.18rem);
+      text-align: left;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 2.2em auto;
+      width: 45%;
+    }
+    .fuss {
+      max-width: 72ch;
+      margin: 22px auto 0;
+      padding-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.88rem;
+    }
+    .fuss a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .fuss a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="leiste">
+    <a href="../buch.html">← Zurück zur Übersicht</a>
+    <div class="werkzeuge">
+      <button type="button" id="schrift-kleiner">A-</button>
+      <button type="button" id="schrift-groesser">A+</button>
+      <button type="button" id="modus-wechsel">Warm</button>
+    </div>
+  </div>
+
+  <article>
+    <div class="meta-kopf">Geschichte 03 · 1975</div>
+    <h1>Das Wundergewehr</h1>
+
+    <p>Hier beginnt dein bereinigter Text aus Word – Absatz für Absatz in einem eigenen <code>&lt;p&gt;</code>-Tag.</p>
+    <p>Zweiter Absatz. Durch die Begrenzung auf rund 72 Zeichen Breite bleibt die Zeile auf dem PC ruhig und auf Smartphone sowie Tablet gut lesbar.</p>
+
+    <hr>
+
+    <p>Nach einem Szenenwechsel nutzt du einfach <code>&lt;hr&gt;</code> für eine dezente Trennlinie.</p>
+  </article>
+
+  <div class="fuss">
+    <a href="../buch.html">Alle Geschichten ansehen</a>
+    <a href="#">Nach oben ↑</a>
+  </div>
+
+  <script>
+    (function () {
+      const absaetze = () => document.querySelectorAll("article p");
+      let groesse = 1.12;
+
+      function setzeGroesse(wert) {
+        groesse = Math.max(0.95, Math.min(1.45, wert));
+        absaetze().forEach((p) => {
+          p.style.fontSize = groesse + "rem";
+        });
+      }
+
+      document.getElementById("schrift-kleiner").addEventListener("click", () => setzeGroesse(groesse - 0.08));
+      document.getElementById("schrift-groesser").addEventListener("click", () => setzeGroesse(groesse + 0.08));
+
+      const modusBtn = document.getElementById("modus-wechsel");
+      modusBtn.addEventListener("click", () => {
+        document.body.classList.toggle("sepia");
+        modusBtn.textContent = document.body.classList.contains("sepia") ? "Hell" : "Warm";
+      });
+    })();
+  </script>
+</body>
+</html>

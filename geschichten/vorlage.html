@@ -1,170 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Geschichte – Digital-Werkstatt</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titel – Digital-Werkstatt</title>
   <style>
     :root {
-      --bg: #f6f7f9;
-      --paper: #ffffff;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --line: #e5e7eb;
-      --accent: #2b4c7e;
-      --btn-bg: #f8fafc;
+      --bg: #fbf8f1;
+      --surface: #ffffff;
+      --text: #2b2620;
+      --muted: #6e655b;
+      --meta-num: #7d756b;
+      --border: #d8d0c3;
+      --btn-bg: #ffffff;
+      --btn-border: #c9c0b1;
     }
-    body.sepia {
-      --bg: #efe9dc;
-      --paper: #fbf7ef;
-      --text: #2c241b;
-      --muted: #6f6253;
-      --line: #dfd5c3;
-      --accent: #5c4328;
-      --btn-bg: #f3ece0;
+
+    body.papier {
+      --bg: #f3f1ec;
+      --surface: #ffffff;
+      --text: #1b1c1f;
+      --muted: #5a6068;
+      --meta-num: #6e757d;
+      --border: #d7dbe0;
+      --btn-bg: #ffffff;
+      --btn-border: #c5ccd4;
     }
-    * { box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.8;
-      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
     }
-    .leiste {
-      max-width: 72ch;
-      margin: 0 auto 18px;
+
+    .kopfzeile {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
+      flex-wrap: wrap;
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.85rem;
     }
+
+    .kopf-links {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .leiste {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .leiste a,
     .leiste button {
-      color: var(--accent);
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 7px;
-      padding: 6px 11px;
+      font-size: 13px;
+      line-height: 1;
+      padding: 7px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--btn-border);
+      background: var(--btn-bg);
+      color: var(--text);
       text-decoration: none;
       cursor: pointer;
-      font-size: 0.84rem;
+      font-family: inherit;
     }
-    .leiste button:hover,
-    .leiste a:hover {
-      background: var(--btn-bg);
+
+    .leiste a:hover,
+    .leiste button:hover {
+      background: var(--bg);
     }
-    .werkzeuge {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
+
+    .seite {
+      max-width: 820px;
+      margin: 28px auto 56px;
+      padding: 0 16px;
     }
-    article {
-      max-width: 72ch;
-      margin: 0 auto;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 36px 28px 44px;
+
+    .blatt {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
     }
-    @media (min-width: 768px) {
-      article {
-        padding: 48px 56px 56px;
+
+    @media (max-width: 640px) {
+      .blatt {
+        padding: 24px 18px;
       }
     }
-    .meta-kopf {
+
+    .werk-zeile {
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.85rem;
+      font-size: 13.5px;
+      letter-spacing: 0.06em;
+      color: var(--meta-num);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .werk-nr {
+      font-weight: 700;
+      color: var(--meta-num);
+    }
+
+    .werk-trenner {
       color: var(--muted);
-      margin-bottom: 8px;
     }
+
+    .werk-jahr {
+      color: var(--muted);
+    }
+
     h1 {
-      margin: 0 0 28px;
-      font-size: clamp(1.55rem, 3vw, 2.1rem);
-      line-height: 1.25;
-      letter-spacing: -0.01em;
-      font-weight: 600;
+      margin: 0 0 26px;
+      font-size: 32px;
+      line-height: 1.2;
+      font-weight: 700;
     }
-    p {
-      margin: 0 0 1.25em;
-      font-size: clamp(1.05rem, 1.3vw, 1.18rem);
-      text-align: left;
+
+    main {
+      max-width: 72ch;
+      font-size: 19px;
+      line-height: 1.72;
     }
+
+    main p {
+      margin: 0 0 1.05em;
+    }
+
     hr {
       border: 0;
-      border-top: 1px solid var(--line);
-      margin: 2.2em auto;
-      width: 45%;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
     }
-    .fuss {
-      max-width: 72ch;
-      margin: 22px auto 0;
-      padding-top: 16px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.88rem;
-    }
-    .fuss a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .fuss a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="leiste">
-    <a href="../buch.html">← Zurück zur Übersicht</a>
-    <div class="werkzeuge">
-      <button type="button" id="schrift-kleiner">A-</button>
-      <button type="button" id="schrift-groesser">A+</button>
-      <button type="button" id="modus-wechsel">Warm</button>
-    </div>
-  </div>
+  <header class="kopfzeile">
+    <div class="kopf-links">Digital-Werkstatt · Nr. 00 · Jahr</div>
+    <nav class="leiste" aria-label="Lesesteuerung">
+      <a href="../buch.html">Buch</a>
+      <button type="button" id="btnMinus">A-</button>
+      <button type="button" id="btnPlus">A+</button>
+      <button type="button" id="btnModus">Papier</button>
+    </nav>
+  </header>
 
-  <article>
-    <div class="meta-kopf">Geschichte 03 · 1975</div>
-    <h1>Das Wundergewehr</h1>
-
-    <p>Hier beginnt dein bereinigter Text aus Word – Absatz für Absatz in einem eigenen <code>&lt;p&gt;</code>-Tag.</p>
-    <p>Zweiter Absatz. Durch die Begrenzung auf rund 72 Zeichen Breite bleibt die Zeile auf dem PC ruhig und auf Smartphone sowie Tablet gut lesbar.</p>
-
-    <hr>
-
-    <p>Nach einem Szenenwechsel nutzt du einfach <code>&lt;hr&gt;</code> für eine dezente Trennlinie.</p>
-  </article>
-
-  <div class="fuss">
-    <a href="../buch.html">Alle Geschichten ansehen</a>
-    <a href="#">Nach oben ↑</a>
+  <div class="seite">
+    <article class="blatt">
+      <div class="werk-zeile">
+        <span class="werk-nr">00</span>
+        <span class="werk-trenner">·</span>
+        <span class="werk-jahr">Jahr</span>
+      </div>
+      <h1>Titel der Geschichte</h1>
+      <main>
+        <p>Hier steht der Text der Geschichte.</p>
+      </main>
+    </article>
   </div>
 
   <script>
     (function () {
-      const absaetze = () => document.querySelectorAll("article p");
-      let groesse = 1.12;
+      var textBereich = document.querySelector("main");
+      var btnMinus = document.getElementById("btnMinus");
+      var btnPlus = document.getElementById("btnPlus");
+      var btnModus = document.getElementById("btnModus");
+      var schriftGroesse = 19;
 
       function setzeGroesse(wert) {
-        groesse = Math.max(0.95, Math.min(1.45, wert));
-        absaetze().forEach((p) => {
-          p.style.fontSize = groesse + "rem";
+        schriftGroesse = Math.max(15, Math.min(28, wert));
+        if (textBereich) {
+          textBereich.style.fontSize = schriftGroesse + "px";
+        }
+      }
+
+      if (btnMinus) {
+        btnMinus.addEventListener("click", function () {
+          setzeGroesse(schriftGroesse - 2);
         });
       }
 
-      document.getElementById("schrift-kleiner").addEventListener("click", () => setzeGroesse(groesse - 0.08));
-      document.getElementById("schrift-groesser").addEventListener("click", () => setzeGroesse(groesse + 0.08));
+      if (btnPlus) {
+        btnPlus.addEventListener("click", function () {
+          setzeGroesse(schriftGroesse + 2);
+        });
+      }
 
-      const modusBtn = document.getElementById("modus-wechsel");
-      modusBtn.addEventListener("click", () => {
-        document.body.classList.toggle("sepia");
-        modusBtn.textContent = document.body.classList.contains("sepia") ? "Hell" : "Warm";
-      });
+      if (btnModus) {
+        btnModus.addEventListener("click", function () {
+          var istPapier = document.body.classList.toggle("papier");
+          btnModus.textContent = istPapier ? "Warm" : "Papier";
+        });
+      }
     })();
   </script>
 </body>

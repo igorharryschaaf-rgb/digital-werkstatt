@@ -1,0 +1,53 @@
+name: Digital-News (Daily 07:00)
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # 07:00 MEZ (Winterzeit) = 06:00 UTC
+  workflow_dispatch:      # Ermöglicht manuellen Testlauf unter "Actions"
+
+permissions:
+  contents: write
+
+jobs:
+  run-daily-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Abhängigkeiten installieren
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+      - name: Digital-News ausführen
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          if [ -f scripts/daily_news.py ]; then
+            python scripts/daily_news.py
+          else
+            echo "scripts/daily_news.py noch nicht vorhanden – Workflow-Testlauf erfolgreich."
+          fi
+
+      - name: Neue Berichte speichern (falls vorhanden)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Digital-News: Neuer Bericht"
+            git push
+          else
+            echo "Keine neuen Berichte zum Speichern."
+          fi

@@ -1,5 +1,6 @@
 import os
 import smtplib
+import ssl
 from datetime import datetime
 from email.message import EmailMessage
 from pathlib import Path
@@ -32,9 +33,9 @@ def create_pdf(output_path: Path, date_str: str) -> None:
 
 
 def send_email(pdf_path: Path, date_str: str) -> None:
-    smtp_user = os.environ.get("SMTP_USER")
-    smtp_pass = os.environ.get("SMTP_APP_PASSWORD")
-    email_to = os.environ.get("EMAIL_TO")
+    smtp_user = (os.environ.get("SMTP_USER") or "").strip()
+    smtp_pass = (os.environ.get("SMTP_APP_PASSWORD") or "").replace(" ", "").strip()
+    email_to = (os.environ.get("EMAIL_TO") or "").strip()
 
     if not all([smtp_user, smtp_pass, email_to]):
         print("E-Mail-Secrets nicht vollständig gesetzt – E-Mail-Versand übersprungen.")
@@ -44,7 +45,9 @@ def send_email(pdf_path: Path, date_str: str) -> None:
     msg["Subject"] = f"Digital-News {date_str}"
     msg["From"] = smtp_user
     msg["To"] = email_to
-    msg.set_content(f"Hallo,\n\nim Anhang findest du den Digital-News-Bericht vom {date_str}.\n")
+    msg.set_content(
+        f"Hallo,\n\nim Anhang findest du den Digital-News-Bericht vom {date_str}.\n"
+    )
 
     with open(pdf_path, "rb") as f:
         msg.add_attachment(
@@ -54,9 +57,19 @@ def send_email(pdf_path: Path, date_str: str) -> None:
             filename=pdf_path.name,
         )
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-        server.login(smtp_user, smtp_pass)
-        server.send_message(msg)
+    context = ssl.create_default_context()
+
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30, context=context) as server:
+            server.login(smtp_user, smtp_pass)
+            server.send_message(msg)
+    except smtplib.SMTPServerDisconnected:
+        with smtplib.SMTP("smtp.gmail.com", 587, timeout=30) as server:
+            server.ehlo()
+            server.starttls(context=context)
+            server.ehlo()
+            server.login(smtp_user, smtp_pass)
+            server.send_message(msg)
 
     print(f"E-Mail gesendet an: {email_to}")
 

@@ -3,7 +3,7 @@ name: Digital-News (Daily 07:00)
 on:
   schedule:
     - cron: '0 6 * * *'   # 07:00 MEZ (Winterzeit) = 06:00 UTC
-  workflow_dispatch:      # Ermöglicht manuellen Testlauf unter "Aktionen"
+  workflow_dispatch:      # Ermöglicht manuellen Testlauf unter "Actions"
 
 permissions:
   contents: write
@@ -44,7 +44,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Berichte/ || true
+          git add reports/ Berichte/ 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "Digital-News: Neuer Bericht"
             git push

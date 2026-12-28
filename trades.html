@@ -21,8 +21,8 @@
     .btn-add { border-color:#3b7a57; min-width:44px; text-align:center; }
     .btn-del { padding:4px 10px; font-size:.82rem; border-color:#6b2c2c; color:#f2b8b5; flex-shrink:0; }
     .list { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:8px; }
-    .chip { display:flex; align-items:center; justify-content:space-between; gap:8px; background:#1c2026; border:1px solid var(--border); border-radius:0; padding:10px 12px; font-size:.9rem; min-height:48px; }
-    .chip-text { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .chip { display:flex; align-items:center; justify-content:space-between; gap:8px; background:#1c2026; border:1px solid var(--border); border-radius:0; padding:10px 12px; font-size:.9rem; font-weight:400; min-height:48px; }
+    .chip-text { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:400; }
     textarea { width:100%; min-height:220px; margin-top:12px; background:#0d1013; color:var(--text); border:1px solid var(--border); border-radius:0; padding:12px; font-family:ui-monospace,Consolas,monospace; font-size:.85rem; }
     .status { margin-top:8px; font-size:.85rem; color:#8ce2b5; }
   </style>
@@ -93,12 +93,12 @@
     function render() {
       const coinList = document.getElementById("coinList");
       coinList.innerHTML = state.coins.map((c, i) =>
-        `<div class="chip"><span class="chip-text"><strong>${c.coin}</strong> <span class="muted">(${c.id})</span></span><button class="btn btn-del" type="button" onclick="removeCoin(${i})">-</button></div>`
+        `<div class="chip"><span class="chip-text">${c.coin} <span class="muted">(${c.id})</span></span><button class="btn btn-del" type="button" onclick="removeCoin(${i})">-</button></div>`
       ).join("") || `<span class="muted">Keine Coins eingetragen.</span>`;
 
       const stockList = document.getElementById("stockList");
       stockList.innerHTML = state.stocks.map((s, i) =>
-        `<div class="chip"><span class="chip-text" title="${s}"><strong>${s}</strong></span><button class="btn btn-del" type="button" onclick="removeStock(${i})">-</button></div>`
+        `<div class="chip"><span class="chip-text" title="${s}">${s}</span><button class="btn btn-del" type="button" onclick="removeStock(${i})">-</button></div>`
       ).join("") || `<span class="muted">Keine Aktien eingetragen.</span>`;
 
       document.getElementById("jsonOut").value = JSON.stringify(state, null, 2);

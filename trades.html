@@ -22,7 +22,7 @@
     .btn-del { padding:4px 10px; font-size:.82rem; border-color:#6b2c2c; color:#f2b8b5; }
     .list { display:flex; flex-wrap:wrap; gap:8px; }
     .chip { display:flex; align-items:center; gap:8px; background:#1c2026; border:1px solid var(--border); border-radius:999px; padding:6px 12px; font-size:.9rem; }
-    textarea { width:100%; min-height:190px; margin-top:12px; background:#0d1013; color:var(--text); border:1px solid var(--border); border-radius:8px; padding:12px; font-family:ui-monospace,Consolas,monospace; font-size:.85rem; }
+    textarea { width:100%; min-height:220px; margin-top:12px; background:#0d1013; color:var(--text); border:1px solid var(--border); border-radius:8px; padding:12px; font-family:ui-monospace,Consolas,monospace; font-size:.85rem; }
     .status { margin-top:8px; font-size:.85rem; color:#8ce2b5; }
   </style>
 </head>
@@ -68,9 +68,25 @@
       coins: [
         { coin: "BTC", id: "bitcoin" },
         { coin: "ETH", id: "ethereum" },
-        { coin: "SOL", id: "solana" }
+        { coin: "SOL", id: "solana" },
+        { coin: "LINK", id: "chainlink" },
+        { coin: "RUNE", id: "thorchain" },
+        { coin: "TAO", id: "bittensor" },
+        { coin: "RENDER", id: "render-token" },
+        { coin: "NEAR", id: "near" },
+        { coin: "TIA", id: "celestia" },
+        { coin: "ADA", id: "cardano" }
       ],
-      stocks: ["NVDA", "TSLA"]
+      stocks: [
+        "MSFT (Microsoft 870747)",
+        "GOOGL (Alphabet A)",
+        "BRK.B (Berkshire Hathaway B)",
+        "AMZN (Amazon)",
+        "NVDA (NVIDIA)",
+        "AVGO (Broadcom)",
+        "AAPL (Apple)",
+        "EWG2 (EUWAX Gold II ETC - Ziel 10%)"
+      ]
     };
 
     function render() {
@@ -102,8 +118,9 @@
 
     document.getElementById("addStock").addEventListener("click", () => {
       const ticker = document.getElementById("stockTicker").value.trim().toUpperCase();
+      const note = document.getElementById("stockName").value.trim();
       if (!ticker) return;
-      state.stocks.push(ticker);
+      state.stocks.push(note ? `${ticker} (${note})` : ticker);
       document.getElementById("stockTicker").value = "";
       document.getElementById("stockName").value = "";
       render();
@@ -124,16 +141,22 @@
       document.getElementById("status").textContent = "watchlist.json heruntergeladen.";
     });
 
-    fetch(WATCHLIST_URL, { cache: "no-store" })
+    fetch(`${WATCHLIST_URL}?t=${Date.now()}`, { cache: "no-store" })
       .then(r => r.ok ? r.json() : null)
       .then(data => {
         if (data && Array.isArray(data.coins)) {
           state.coins = data.coins;
           state.stocks = Array.isArray(data.stocks) ? data.stocks : [];
+          document.getElementById("status").textContent = "Geladen aus data/watchlist.json.";
+        } else {
+          document.getElementById("status").textContent = "Fallback aktiv (watchlist.json nicht erreichbar).";
         }
         render();
       })
-      .catch(() => render());
+      .catch(() => {
+        document.getElementById("status").textContent = "Fallback aktiv (Abruf fehlgeschlagen).";
+        render();
+      });
   </script>
 </body>
 </html>

@@ -1,0 +1,8 @@
+{
+  "coins": [
+    {"coin": "BTC", "id": "bitcoin"},
+    {"coin": "ETH", "id": "ethereum"},
+    {"coin": "SOL", "id": "solana"}
+  ],
+  "stocks": ["TSLA", "NVDA", "MSFT"]
+}

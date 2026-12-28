@@ -20,6 +20,7 @@
     .card p { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
     .btn { display:inline-block; padding:8px 14px; background:var(--btn); color:var(--text); border:1px solid var(--border); border-radius:6px; text-decoration:none; font-size:.88rem; }
     .btn:hover { background:var(--hover); border-color:var(--accent); }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; }
     ul { list-style:none; }
     li { border-top:1px solid var(--border); padding:12px 0; display:flex; justify-content:space-between; align-items:center; gap:12px; }
     li:first-child { border-top:none; }
@@ -42,14 +43,17 @@
       <div class="card">
         <div class="label">Watchlist</div>
         <h2>Meine Trades</h2>
-        <p>Coins und Aktien direkt in <code>watchlist.json</code> anpassen.</p>
-        <a class="btn" href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/edit/main/data/watchlist.json" target="_blank" rel="noopener">Meine Trades bearbeiten</a>
+        <p>Coins und Aktien mit „+“ und „-“ verwalten und <code>watchlist.json</code> erzeugen.</p>
+        <a class="btn" href="./trades.html">Meine Trades</a>
       </div>
       <div class="card">
         <div class="label">Bearbeiten</div>
         <h2>Workflow &amp; Regeln</h2>
-        <p>Cron-Job (07:00 Uhr) und Konfiguration direkt auf GitHub bearbeiten.</p>
-        <a class="btn" href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/blob/main/.github/workflows/daily-news.yml" target="_blank" rel="noopener">Link für Bearbeiten</a>
+        <p>Regeln lesen oder Cron-Job (07:00 Uhr) direkt auf GitHub bearbeiten.</p>
+        <div class="actions">
+          <a class="btn" href="./regeln.html">Regeln lesen</a>
+          <a class="btn" href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/blob/main/.github/workflows/daily-news.yml" target="_blank" rel="noopener">Link für Bearbeiten</a>
+        </div>
       </div>
     </div>
     <div class="card">

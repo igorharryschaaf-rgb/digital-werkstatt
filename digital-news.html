@@ -5,64 +5,123 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Digital-News · Digitalwerkstatt</title>
   <style>
-    :root { --bg:#111315; --card:#16181c; --border:#2a2e35; --text:#f0f2f5; --muted:#9aa0a6; --btn:#1e2228; --hover:#2a2f38; --accent:#4c8bf5; }
-    * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; padding:40px 20px; line-height:1.5; }
-    .container { max-width:960px; margin:0 auto; }
-    header { border-bottom:1px solid var(--border); padding-bottom:20px; margin-bottom:28px; }
-    .back { color:var(--muted); text-decoration:none; font-size:.9rem; display:inline-block; margin-bottom:10px; }
-    h1 { font-size:1.8rem; margin-bottom:6px; }
-    .muted { color:var(--muted); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-bottom:24px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:20px; }
-    .label { font-size:.78rem; color:var(--muted); text-transform:uppercase; margin-bottom:6px; }
-    .card h2 { font-size:1.15rem; margin-bottom:8px; }
-    .card p { color:var(--muted); font-size:.9rem; margin-bottom:14px; }
-    .btn { display:inline-block; padding:8px 14px; background:var(--btn); color:var(--text); border:1px solid var(--border); border-radius:6px; text-decoration:none; font-size:.88rem; }
-    .btn:hover { background:var(--hover); border-color:var(--accent); }
-    .actions { display:flex; gap:8px; flex-wrap:wrap; }
-    ul { list-style:none; }
-    li { border-top:1px solid var(--border); padding:12px 0; display:flex; justify-content:space-between; align-items:center; gap:12px; }
-    li:first-child { border-top:none; }
+    :root {
+      --bg: #111315;
+      --card: #16181c;
+      --border: #2a2e35;
+      --text: #f0f2f5;
+      --muted: #9aa0a6;
+      --btn: #1e2228;
+      --hover: #2a2f38;
+      --accent: #4c8bf5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 32px 20px;
+      line-height: 1.5;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 1.7rem; margin-bottom: 6px; font-weight: 400; }
+    h2 { font-size: 1.15rem; margin: 0 0 12px; font-weight: 400; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 18px;
+      margin-top: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--btn);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 0;
+      padding: 12px 14px;
+      min-height: 48px;
+      font-size: 0.92rem;
+      font-weight: 400;
+      text-decoration: none;
+      cursor: pointer;
+      text-align: center;
+    }
+    .btn:hover {
+      background: var(--hover);
+      border-color: var(--accent);
+    }
+    .btn-action {
+      border-color: #3b7a57;
+    }
+    .info {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <a class="back" href="./index.html">← Zurück zur Digitalwerkstatt</a>
-      <h1>Digital-News</h1>
-      <p class="muted">E-Mail: Watchlist/Trade-Liste · YouTube: Gesamtmarkt (1W–3W)</p>
-    </header>
-    <div class="grid">
-      <div class="card">
-        <div class="label">Lesen</div>
-        <h2>Aktuelles PDF</h2>
-        <p>Watchlist-Bericht: Coins &amp; Aktien.</p>
-        <a class="btn" href="./reports/20261227_Digital-News_v2.pdf" target="_blank" rel="noopener">PDF öffnen</a>
-      </div>
-      <div class="card">
-        <div class="label">Watchlist</div>
-        <h2>Meine Trades</h2>
-        <p>Coins und Aktien mit „+“ und „-“ verwalten und <code>watchlist.json</code> erzeugen.</p>
-        <a class="btn" href="./trades.html">Meine Trades</a>
-      </div>
-      <div class="card">
-        <div class="label">Bearbeiten</div>
-        <h2>Workflow &amp; Regeln</h2>
-        <p>Regeln lesen oder Cron-Job (07:00 Uhr) direkt auf GitHub bearbeiten.</p>
-        <div class="actions">
-          <a class="btn" href="./regeln.html">Regeln lesen</a>
-          <a class="btn" href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/blob/main/.github/workflows/daily-news.yml" target="_blank" rel="noopener">Link für Bearbeiten</a>
-        </div>
-      </div>
-    </div>
+    <a class="back" href="./index.html">← Zurück zur Übersicht</a>
+    <h1>Digital-News</h1>
+    <p class="muted">Tägliche automatisierte Markt- und News-Berichte (Coins, Aktien &amp; YouTube).</p>
+
     <div class="card">
-      <div class="label">Archiv</div>
-      <h2>Berichte</h2>
-      <ul>
-        <li><span><strong>20261227</strong> – Digital-News v2</span><a class="btn" href="./reports/20261227_Digital-News_v2.pdf" target="_blank" rel="noopener">PDF</a></li>
-        <li><span><strong>20261227</strong> – Testlauf v2</span><a class="btn" href="./reports/20261227_Digital-News_Testlauf_v2.pdf" target="_blank" rel="noopener">PDF</a></li>
-      </ul>
+      <h2>Steuerung</h2>
+      <div class="grid">
+        <a class="btn" href="./trades.html">Meine Trades</a>
+        <a class="btn" href="./regeln.html">Regeln lesen</a>
+        <a
+          class="btn btn-action"
+          href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/actions/workflows/daily-news.yml"
+          target="_blank"
+          rel="noopener"
+        >
+          Test-News jetzt senden
+        </a>
+        <a
+          class="btn"
+          href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/tree/main/reports"
+          target="_blank"
+          rel="noopener"
+        >
+          Berichte (Archiv)
+        </a>
+      </div>
+      <p class="info">
+        Der Knopf „Test-News jetzt senden“ öffnet direkt den GitHub-Workflow – dort einmal auf „Run workflow“ klicken.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>YouTube-Berichte (Markdown)</h2>
+      <div class="grid">
+        <a
+          class="btn"
+          href="https://github.com/igorharryschaaf-rgb/digital-werkstatt/tree/main/reports/youtube"
+          target="_blank"
+          rel="noopener"
+        >
+          YouTube-Ordner öffnen
+        </a>
+      </div>
     </div>
   </div>
 </body>

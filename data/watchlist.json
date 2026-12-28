@@ -1,8 +1,24 @@
 {
   "coins": [
-    {"coin": "BTC", "id": "bitcoin"},
-    {"coin": "ETH", "id": "ethereum"},
-    {"coin": "SOL", "id": "solana"}
+    { "coin": "BTC", "id": "bitcoin" },
+    { "coin": "ETH", "id": "ethereum" },
+    { "coin": "SOL", "id": "solana" },
+    { "coin": "LINK", "id": "chainlink" },
+    { "coin": "RUNE", "id": "thorchain" },
+    { "coin": "TAO", "id": "bittensor" },
+    { "coin": "RENDER", "id": "render-token" },
+    { "coin": "NEAR", "id": "near" },
+    { "coin": "TIA", "id": "celestia" },
+    { "coin": "ADA", "id": "cardano" }
   ],
-  "stocks": ["TSLA", "NVDA", "MSFT"]
+  "stocks": [
+    "MSFT (Microsoft 870747)",
+    "GOOGL (Alphabet A)",
+    "BRK.B (Berkshire Hathaway B)",
+    "AMZN (Amazon)",
+    "NVDA (NVIDIA)",
+    "AVGO (Broadcom)",
+    "AAPL (Apple)",
+    "EWG2 (EUWAX Gold II ETC - Ziel 10%)"
+  ]
 }
